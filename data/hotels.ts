@@ -63,6 +63,59 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "id": "hk-kimpton-select-nights-2026-12",
+    "availableDates": [
+      "2026-12-04",
+      "2026-12-11",
+      "2026-12-18",
+      "2026-12-23",
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "房型及早餐请询",
+    "price": "2860",
+    "priceUnit": "人民币 / 晚"
+  },
+  {
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "checkIn": "2026-12-31",
+    "checkOut": "2027-01-01",
+    "dateLabel": "12月31日入住 · 1月1日退房",
+    "priceUnit": "起 / 晚",
+    "id": "hk-kimpton-nye-from-2026-12-31",
+    "room": "跨年房 · 房型及早餐请询",
+    "price": "5500"
+  },
+  {
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "checkIn": "2026-12-31",
+    "checkOut": "2027-01-01",
+    "dateLabel": "12月31日入住 · 1月1日退房",
+    "priceUnit": "起 / 晚",
+    "id": "hk-kimpton-nye-fireworks-2026-12-31",
+    "room": "烟花房 · 房型、观赏视线及早餐请询",
+    "price": "14300"
+  },
+  {
     "id": "sz-yantian-hyatt-ocean-king-2026-11-30",
     "hotel": "深圳盐田凯悦酒店",
     "englishName": "HYATT REGENCY SHENZHEN YANTIAN",
