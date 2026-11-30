@@ -63,6 +63,23 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-yantian-hyatt-ocean-king-2026-11-30",
+    "hotel": "深圳盐田凯悦酒店",
+    "englishName": "HYATT REGENCY SHENZHEN YANTIAN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "checkIn": "2026-11-30",
+    "checkOut": "2026-12-01",
+    "dateLabel": "11月30日入住 · 仅限当晚",
+    "room": "尊贵海景大床房",
+    "breakfast": "双早",
+    "price": "400",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "hk-kimpton-ocean-king-2026-12-31",
     "hotel": "香港尖沙咀金普顿酒店",
     "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
