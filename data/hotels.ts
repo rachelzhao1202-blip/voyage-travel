@@ -63,6 +63,23 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-raffles-deluxe-city-2026-12-03",
+    "hotel": "深圳鹏瑞莱佛士酒店",
+    "englishName": "RAFFLES SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "checkIn": "2026-12-03",
+    "checkOut": "2026-12-04",
+    "dateLabel": "12月3日入住 · 仅限当晚",
+    "room": "豪华城景房",
+    "breakfast": "双早",
+    "price": "2088",
+    "priceUnit": "人民币 / 晚"
+  },
+  {
     "id": "gz-ritz-tower-river-package-dec03-05-2026",
     "hotel": "广州丽思卡尔顿酒店",
     "englishName": "THE RITZ-CARLTON GUANGZHOU",
@@ -251,23 +268,6 @@ export const hotelOffers: HotelOffer[] = [
     "priceUnit": "人民币 / 晚",
     "breakfast": "双早",
     "highlight": "给房卡入住"
-  },
-  {
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "id": "sz-dameisha-intercontinental-2br-2026-12-02",
-    "hotel": "深圳大梅沙京基洲际度假酒店",
-    "englishName": "INTERCONTINENTAL SHENZHEN DAMEISHA RESORT",
-    "checkIn": "2026-12-02",
-    "checkOut": "2026-12-03",
-    "dateLabel": "12月2日入住 · 仅限当晚",
-    "room": "海景双卧大床套房 · 170㎡，两间卧室各一张2米大床",
-    "price": "2969",
-    "priceUnit": "人民币 / 套 / 晚",
-    "highlight": "一套两间卧室，整套预订"
   },
   {
     "city": "深圳",
