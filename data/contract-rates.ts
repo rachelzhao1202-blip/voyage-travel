@@ -84,6 +84,24 @@ const regularCityRates: CityContractRates[] = [
     ],
   },
   {
+    city: '新加坡', updatedOn: '2026-12-03',
+    cooperationNotes: ['新加坡年末特价，均为人民币每晚起价；康莱德、香格里拉及JEN的具体门店请询。'],
+    hotels: [
+      { name: '新加坡康莱德', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '1800起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡香格里拉', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '1800起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡JEN', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '1800起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡W酒店', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2100起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡JW万豪', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2100起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡威斯汀', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2100起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡丽思卡尔顿', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2500起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡瑞吉', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2500起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡艾迪逊', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2500起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡文华东方', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2800起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡莱佛士', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2800起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+      { name: '新加坡滨海湾金沙', rates: [{ room: '年末特价 · 房型、早餐请询', priceText: '2800起', unit: ' / 晚', kind: 'flexible', validity: '具体入住日期与房态请询', expiresOn: '2026-12-31' }] },
+    ],
+  },
+  {
     city: '海外', updatedOn: '2026-11-16',
     hotels: [
       { name: '富国岛柏悦酒店', rates: [{ room: '12月18日之后可订 · 房型、早餐请询', priceText: '2000+' }] },
