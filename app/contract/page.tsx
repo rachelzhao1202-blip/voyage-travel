@@ -53,7 +53,8 @@ export default function ContractRatesPage() {
   };
   const hasFlexible = current.hotels.some((hotel) => hotel.rates.some((rate) => rate.kind === 'flexible'));
   const hasPrices = current.hotels.some((hotel) => hotel.rates.some((rate) => rate.price != null || rate.priceText || rate.periodPrices?.length));
-  const listTitle = hasFlexible ? '房源清单' : city === '澳门' ? '房源价格' : city === '苏杭' ? '协议价与可询房源' : '协议价';
+  const isSingapore = city === '新加坡';
+  const listTitle = isSingapore ? '年末特价' : hasFlexible ? '房源清单' : city === '澳门' ? '房源价格' : city === '苏杭' ? '协议价与可询房源' : '协议价';
 
   function chooseCity(value: string) {
     setCity(value);
@@ -124,11 +125,12 @@ export default function ContractRatesPage() {
           <span>{current.hotels.length} 家</span>
         </div>
         <p className="contract-notice">
-          {hasFlexible ? '协议价为平日参考；房券及灵活日期报价以各条使用条件、计价单位和有效期为准。具体日期与房态请私聊确认。'
+          {isSingapore ? (hasPrices ? '以下为年末活动参考起价，具体入住日期、房态及最终价格请询。' : '暂无在售年末特价。')
+            : hasFlexible ? '协议价为平日参考；房券及灵活日期报价以各条使用条件、计价单位和有效期为准。具体日期与房态请私聊确认。'
             : city === '澳门' ? '按周中、周五、周六等时段展示；具体日期、房态和最终价格请私聊确认。'
             : `${hasPrices ? '所示为平日协议价，' : ''}具体日期、价格与房态请私聊确认。`}
         </p>
-        {current.cooperationNotes?.length ? (
+        {current.cooperationNotes?.length && (!isSingapore || hasPrices) ? (
           <aside className="contract-cooperation" aria-label="城市合作说明">
             {current.cooperationNotes.map((note) => <p key={note}>{note}</p>)}
           </aside>
@@ -141,7 +143,7 @@ export default function ContractRatesPage() {
               {hotel.rates.map((rate, rateIndex) => (
                 <div className={`contract-rate${rate.periodPrices ? ' contract-rate-schedule' : ''}`} key={`${rate.room}-${rateIndex}`}>
                   <span>{rate.room || '房型请询'}
-                    {rate.kind === 'flexible' && <small className="contract-validity">房券 / 灵活日期 · {rate.validity}</small>}
+                    {rate.kind === 'flexible' && <small className="contract-validity">{!isSingapore && '房券 / 灵活日期 · '}{rate.validity}</small>}
                   </span>
                   {rate.periodPrices ? (
                     <div className={`contract-period-prices${rate.periodPrices.length === 2 ? ' two' : ''}`}>
