@@ -63,23 +63,6 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
     {
-      "id": "sh-waldorf-qiantan-river-king-20261206",
-      "hotel": "上海前滩华尔道夫酒店",
-      "englishName": "WALDORF ASTORIA SHANGHAI QIANTAN",
-      "city": "上海",
-      "cityEnglish": "SHANGHAI",
-      "region": "江浙沪",
-      "homepage": true,
-      "checkIn": "2026-12-06",
-      "checkOut": "2026-12-07",
-      "dateLabel": "12月6日入住 · 1晚",
-      "room": "全江景大床",
-      "breakfast": "双早",
-      "price": "2808",
-      "priceUnit": "人民币 / 晚",
-      "status": "available"
-    },
-    {
       "id": "sh-kimpton-qiantan-cool-king-20261218",
       "hotel": "上海金普顿前滩酒店",
       "englishName": "KIMPTON QIANTAN SHANGHAI",
@@ -113,22 +96,6 @@ export const hotelOffers: HotelOffer[] = [
       "expiresOn": "2026-12-14",
       "highlight": "按晚报价，具体房态请询"
     },
-  {
-    "id": "gz-indigo-haixinsha-dec06-2026",
-    "hotel": "广州海心沙英迪格酒店",
-    "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "checkIn": "2026-12-06",
-    "checkOut": "2026-12-07",
-    "dateLabel": "12月6日入住 · 12月7日退房",
-    "room": "房型及早餐请询",
-    "price": "1485",
-    "priceUnit": "人民币 / 晚"
-  },
   {
     "city": "深圳",
     "cityEnglish": "SHENZHEN",
@@ -337,23 +304,6 @@ export const hotelOffers: HotelOffer[] = [
     "breakfast": "双早",
     "priceUnit": "人民币 / 晚",
     "status": "available"
-  },
-  {
-    "city": "珠海",
-    "cityEnglish": "ZHUHAI",
-    "hotel": "珠海华发喜来登酒店",
-    "englishName": "SHERATON ZHUHAI HOTEL",
-    "id": "zhuhai-sheraton-2026-12-06",
-    "region": "粤港澳",
-    "homepage": true,
-    "room": "大床房或双床房",
-    "price": "2198",
-    "breakfast": "双早",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "checkIn": "2026-12-06",
-    "checkOut": "2026-12-07",
-    "dateLabel": "12月6日入住"
   },
   {
     "city": "珠海",
@@ -585,24 +535,6 @@ export const hotelOffers: HotelOffer[] = [
     price: "4180",
     priceUnit: "（计价请询）",
     homepage: true,
-    status: "available",
-  },
-  {
-    id: "hk-harbourview-intercontinental-20261130",
-    hotel: "香港海景嘉福洲际酒店",
-    englishName: "INTERCONTINENTAL GRAND STANFORD HONG KONG",
-    city: "香港",
-    cityEnglish: "HONG KONG",
-    region: "粤港澳",
-    homepage: true,
-    checkIn: "2026-12-06",
-    checkOut: "2026-12-07",
-    expiresOn: "2026-12-06",
-    dateLabel: "12月6日入住 · 12月7日退房",
-    room: "房型请询",
-    breakfast: "双早",
-    price: "1400",
-    priceUnit: "人民币 / 晚",
     status: "available",
   },
   {
