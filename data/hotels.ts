@@ -467,7 +467,7 @@ export const hotelOffers: HotelOffer[] = [
     cityEnglish: 'GUANGZHOU',
     region: '粤港澳',
     homepage: true,
-    dateLabel: '12月7日、8日相关房期 · 具体入住日期请询',
+    dateLabel: '12月8日相关房期 · 房态请询',
     expiresOn: '2026-12-08',
     room: '豪华房',
     breakfast: '不含早餐',
