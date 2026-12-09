@@ -460,22 +460,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    id: 'guangzhou-conrad-deluxe-20261207',
-    hotel: '广州康莱德酒店',
-    englishName: 'CONRAD GUANGZHOU',
-    city: '广州',
-    cityEnglish: 'GUANGZHOU',
-    region: '粤港澳',
-    homepage: true,
-    dateLabel: '12月8日相关房期 · 房态请询',
-    expiresOn: '2026-12-08',
-    room: '豪华房',
-    breakfast: '不含早餐',
-    price: '1149',
-    priceUnit: '（计价待确认）',
-    status: 'available',
-  },
-  {
     id: 'sanya-atlantis-ocean-202612',
     hotel: '三亚亚特兰蒂斯酒店',
     englishName: 'ATLANTIS SANYA',
