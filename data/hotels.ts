@@ -96,40 +96,8 @@ export const hotelOffers: HotelOffer[] = [
       "expiresOn": "2026-12-14",
       "highlight": "按晚报价，具体房态请询"
     },
-  {
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "hotel": "深圳湾安达仕酒店",
-    "englishName": "ANDAZ SHENZHEN BAY",
-    "checkIn": "2026-12-09",
-    "checkOut": "2026-12-10",
-    "dateLabel": "12月9日入住 · 仅限当晚",
-    "room": "城景房 · 具体房型随机",
-    "priceUnit": "人民币 / 晚",
-    "id": "sz-andaz-city-2026-12-09-bf",
-    "breakfast": "双早",
-    "price": "2077"
-  },
-  {
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "hotel": "深圳湾安达仕酒店",
-    "englishName": "ANDAZ SHENZHEN BAY",
-    "checkIn": "2026-12-09",
-    "checkOut": "2026-12-10",
-    "dateLabel": "12月9日入住 · 仅限当晚",
-    "room": "城景房 · 具体房型随机",
-    "priceUnit": "人民币 / 晚",
-    "id": "sz-andaz-city-2026-12-09-ro",
-    "breakfast": "无早",
-    "price": "1925"
-  },
+
+
   {
     "city": "香港",
     "cityEnglish": "HONG KONG",
@@ -305,23 +273,7 @@ export const hotelOffers: HotelOffer[] = [
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
-  {
-    "city": "珠海",
-    "cityEnglish": "ZHUHAI",
-    "hotel": "珠海华发喜来登酒店",
-    "englishName": "SHERATON ZHUHAI HOTEL",
-    "id": "zhuhai-sheraton-2026-12-10",
-    "region": "粤港澳",
-    "homepage": true,
-    "room": "大床房或双床房",
-    "price": "2198",
-    "breakfast": "双早",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "checkIn": "2026-12-10",
-    "checkOut": "2026-12-11",
-    "dateLabel": "12月10日入住"
-  },
+
   {
     "city": "珠海",
     "cityEnglish": "ZHUHAI",
