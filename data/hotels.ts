@@ -109,7 +109,6 @@ export const hotelOffers: HotelOffer[] = [
     "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
     "id": "hk-kimpton-select-nights-2026-12",
     "availableDates": [
-      "2026-12-11",
       "2026-12-18",
       "2026-12-23",
       "2026-12-29"
@@ -274,23 +273,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
 
-  {
-    "city": "珠海",
-    "cityEnglish": "ZHUHAI",
-    "hotel": "珠海华发喜来登酒店",
-    "englishName": "SHERATON ZHUHAI HOTEL",
-    "id": "zhuhai-sheraton-2026-12-11",
-    "region": "粤港澳",
-    "homepage": true,
-    "room": "大床房或双床房",
-    "price": "2198",
-    "breakfast": "双早",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "checkIn": "2026-12-11",
-    "checkOut": "2026-12-12",
-    "dateLabel": "12月11日入住"
-  },
   {
     "id": "sanya-yalong-pullman-villa-dec30-2026",
     "hotel": "三亚亚龙湾铂尔曼别墅度假酒店",
