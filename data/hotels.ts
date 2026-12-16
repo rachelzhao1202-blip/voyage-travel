@@ -62,6 +62,337 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 仅收录用户明确说“加入主页特价”的房源；其他资料保留在内部清单。
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
+  {
+    "id": "hk-kimpton-festive-202612-24-1",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24"
+    ],
+    "expiresOn": "2026-12-24",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "4560",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kimpton-festive-202612-25-2",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "4800",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kimpton-festive-202612-31-3",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "尊享维港海景大床房（带浴缸）",
+    "price": "17400",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kerry-festive-202612-24-26-1",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "豪华客房",
+    "breakfast": "双早",
+    "price": "2760",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kerry-festive-202612-24-26-2",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "豪华海景房",
+    "breakfast": "双早",
+    "price": "3312",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kerry-festive-202612-25-3",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "豪华客房",
+    "breakfast": "双早",
+    "price": "2990",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kerry-festive-202612-25-4",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "超豪华房",
+    "breakfast": "双早",
+    "price": "3105",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kowloon-shangri-la-festive-202612-24-26-1",
+    "hotel": "九龙香格里拉酒店",
+    "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "半海景房",
+    "breakfast": "双早",
+    "price": "3220",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kowloon-shangri-la-festive-202612-24-26-2",
+    "hotel": "九龙香格里拉酒店",
+    "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "3600",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kowloon-shangri-la-festive-202612-25-3",
+    "hotel": "九龙香格里拉酒店",
+    "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "半海景房",
+    "breakfast": "双早",
+    "price": "3335",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kowloon-shangri-la-festive-202612-25-4",
+    "hotel": "九龙香格里拉酒店",
+    "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "3720",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-tsim-sha-tsui-hyatt-festive-202612-24-26-1",
+    "hotel": "香港尖沙咀凯悦酒店",
+    "englishName": "HYATT REGENCY HONG KONG, TSIM SHA TSUI",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "豪华大床房",
+    "breakfast": "无早",
+    "price": "2875",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-tsim-sha-tsui-hyatt-festive-202612-25-2",
+    "hotel": "香港尖沙咀凯悦酒店",
+    "englishName": "HYATT REGENCY HONG KONG, TSIM SHA TSUI",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "豪华大床房",
+    "breakfast": "无早",
+    "price": "2990",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-tsim-sha-tsui-hyatt-festive-202612-31-3",
+    "hotel": "香港尖沙咀凯悦酒店",
+    "englishName": "HYATT REGENCY HONG KONG, TSIM SHA TSUI",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房／双床房",
+    "breakfast": "双早",
+    "price": "6000",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "随机升级，具体房型以酒店确认为准"
+  },
+  {
+    "id": "hk-murray-festive-202612-24-26-1",
+    "hotel": "香港美利酒店（尼依格罗）",
+    "englishName": "THE MURRAY, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "高级大床房",
+    "breakfast": "双早",
+    "price": "3312",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-murray-festive-202612-25-2",
+    "hotel": "香港美利酒店（尼依格罗）",
+    "englishName": "THE MURRAY, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "高级大床房",
+    "breakfast": "双早",
+    "price": "3600",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-jw-marriott-festive-202612-24-26-1",
+    "hotel": "香港JW万豪酒店",
+    "englishName": "JW MARRIOTT HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "豪华大床房",
+    "breakfast": "双早",
+    "price": "3312",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-jw-marriott-festive-202612-25-2",
+    "hotel": "香港JW万豪酒店",
+    "englishName": "JW MARRIOTT HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "豪华大床房",
+    "breakfast": "双早",
+    "price": "3600",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
     {
       "id": "sh-kimpton-qiantan-cool-king-20261218",
       "hotel": "上海金普顿前滩酒店",
@@ -79,25 +410,6 @@ export const hotelOffers: HotelOffer[] = [
       "priceUnit": "人民币 / 晚",
       "status": "available"
     },
-    {
-      "id": "sh-hyatt-place-new-hongqiao-dec05-14",
-      "hotel": "上海新虹桥凯悦嘉轩酒店",
-      "englishName": "HYATT PLACE SHANGHAI NEW HONGQIAO",
-      "city": "上海",
-      "cityEnglish": "SHANGHAI",
-      "region": "江浙沪",
-      "homepage": true,
-      "dateLabel": "12月14日前指定日期可询",
-      "room": "大床房",
-      "breakfast": "双早",
-      "price": "322",
-      "priceUnit": "人民币 / 晚",
-      "status": "available",
-      "expiresOn": "2026-12-14",
-      "highlight": "按晚报价，具体房态请询"
-    },
-
-
   {
     "city": "香港",
     "cityEnglish": "HONG KONG",
@@ -158,68 +470,13 @@ export const hotelOffers: HotelOffer[] = [
     "homepage": true,
     "status": "available",
     "priceUnit": "人民币 / 晚",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "checkIn": "2026-12-31",
-    "checkOut": "2027-01-01",
-    "dateLabel": "12月31日入住 · 1月1日退房",
-    "id": "hk-kimpton-premium-harbour-tub-2026-12-31",
-    "room": "尊享维港海景大床房（带浴缸）",
-    "price": "16499"
-  },
-  {
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "priceUnit": "人民币 / 晚",
-    "checkIn": "2026-12-31",
-    "checkOut": "2027-01-01",
-    "dateLabel": "12月31日入住 · 1月1日退房",
-    "hotel": "香港尖沙咀凯悦酒店",
-    "englishName": "HYATT REGENCY HONG KONG, TSIM SHA TSUI",
-    "id": "hk-tsim-sha-tsui-hyatt-2026-12-31",
-    "room": "大床房／双床房",
-    "breakfast": "双早",
-    "highlight": "随机升级，具体房型以酒店确认为准",
-    "price": "5500"
-  },
-  {
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "priceUnit": "人民币 / 晚",
     "hotel": "香港嘉里酒店",
     "englishName": "KERRY HOTEL HONG KONG",
     "availableDates": [
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-26"
+      "2026-12-25"
     ],
-    "expiresOn": "2026-12-26",
-    "id": "hk-kerry-deluxe-2026-12-24-26",
-    "room": "豪华客房",
-    "price": "1980"
-  },
-  {
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "priceUnit": "人民币 / 晚",
-    "hotel": "香港嘉里酒店",
-    "englishName": "KERRY HOTEL HONG KONG",
-    "availableDates": [
-      "2026-12-24",
-      "2026-12-25",
-      "2026-12-26"
-    ],
-    "expiresOn": "2026-12-26",
-    "id": "hk-kerry-deluxe-sea-2026-12-24-26",
+    "expiresOn": "2026-12-25",
+    "id": "hk-kerry-deluxe-sea-2026-12-25",
     "room": "豪华海景房",
     "price": "2420"
   },
@@ -272,7 +529,6 @@ export const hotelOffers: HotelOffer[] = [
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
-
   {
     "id": "sanya-yalong-pullman-villa-dec30-2026",
     "hotel": "三亚亚龙湾铂尔曼别墅度假酒店",
@@ -510,4 +766,3 @@ export const hotelOffers: HotelOffer[] = [
     status: "available",
   },
 ];
-
