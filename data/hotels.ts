@@ -63,6 +63,203 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "mo-mandarin-bay-king-dec28-pkg-2026",
+    "hotel": "澳门文华东方酒店",
+    "englishName": "MANDARIN ORIENTAL MACAU",
+    "city": "澳门",
+    "cityEnglish": "MACAU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-28"
+    ],
+    "expiresOn": "2026-12-28",
+    "room": "湾海景大床房",
+    "breakfast": "双早",
+    "price": "2998",
+    "priceUnit": "人民币 / 两晚",
+    "status": "available",
+    "checkIn": "2026-12-28",
+    "checkOut": "2026-12-30",
+    "filterDates": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "dateLabel": "12月28日入住至30日退房 · 连住两晚",
+    "highlight": "¥1,499／晚 · 两晚连住",
+    "featured": true,
+    "recommendation": 110
+  },
+  {
+    "id": "hk-centric-high-floor-harbour-dec31-2026",
+    "hotel": "香港维港凯悦尚萃酒店",
+    "englishName": "HYATT CENTRIC VICTORIA HARBOUR HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "高层海景房",
+    "breakfast": "含早餐",
+    "price": "2639",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "featured": true,
+    "recommendation": 106
+  },
+  {
+    "id": "gz-w-fantastic-nobf-dec18-2026",
+    "hotel": "广州W酒店",
+    "englishName": "W GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-18"
+    ],
+    "expiresOn": "2026-12-18",
+    "room": "奇幻套房",
+    "breakfast": "无早",
+    "price": "1858",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "featured": true,
+    "recommendation": 105
+  },
+  {
+    "id": "gz-w-fantastic-bf-dec18-2026",
+    "hotel": "广州W酒店",
+    "englishName": "W GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-18"
+    ],
+    "expiresOn": "2026-12-18",
+    "room": "奇幻套房",
+    "breakfast": "双早",
+    "price": "1968",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-fairfield-dameisha-dec19-2026",
+    "hotel": "深圳大梅沙万枫酒店",
+    "englishName": "FAIRFIELD BY MARRIOTT SHENZHEN DAMEISHA",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-19"
+    ],
+    "expiresOn": "2026-12-19",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "580",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-futian-shangrila-dec19-2026",
+    "hotel": "深圳福田香格里拉",
+    "englishName": "FUTIAN SHANGRI-LA SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-19"
+    ],
+    "expiresOn": "2026-12-19",
+    "room": "房型请询",
+    "breakfast": "双早",
+    "price": "1320",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-airport-hyatt-dec19-2026",
+    "hotel": "深圳机场凯悦酒店",
+    "englishName": "HYATT REGENCY SHENZHEN AIRPORT",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-19"
+    ],
+    "expiresOn": "2026-12-19",
+    "room": "房型请询",
+    "breakfast": "双早",
+    "price": "700",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-airport-hyatt-airport-view-dec20-2026",
+    "hotel": "深圳机场凯悦酒店",
+    "englishName": "HYATT REGENCY SHENZHEN AIRPORT",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-20"
+    ],
+    "expiresOn": "2026-12-20",
+    "room": "空港景观大床房",
+    "breakfast": "双早",
+    "price": "680",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-airport-hyatt-suite-dec20-2026",
+    "hotel": "深圳机场凯悦酒店",
+    "englishName": "HYATT REGENCY SHENZHEN AIRPORT",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-20"
+    ],
+    "expiresOn": "2026-12-20",
+    "room": "套房",
+    "breakfast": "双早",
+    "price": "1099",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sh-banyan-tree-bund-dec20-21-2026",
+    "hotel": "上海外滩悦榕庄",
+    "englishName": "BANYAN TREE SHANGHAI ON THE BUND",
+    "city": "上海",
+    "cityEnglish": "SHANGHAI",
+    "region": "江浙沪",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-20",
+      "2026-12-21"
+    ],
+    "expiresOn": "2026-12-21",
+    "room": "外滩全江景大床房",
+    "breakfast": "双早",
+    "price": "2199",
+    "priceUnit": "人民币 / 晚",
+    "status": "limited",
+    "dateLabel": "12月20日或21日入住 · 任选一晚",
+    "stock": 1
+  },
+  {
     "id": "hk-four-points-tung-chung-dec18-19-2026",
     "hotel": "香港东涌福朋喜来登酒店",
     "englishName": "FOUR POINTS HONG KONG TUNG CHUNG",
