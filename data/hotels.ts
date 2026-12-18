@@ -86,60 +86,6 @@ export const hotelOffers: HotelOffer[] = [
     "highlight": "香港亚博演出日住宿"
   },
   {
-    "id": "hk-kimpton-double-breakfast-dec17-2026",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-17"
-    ],
-    "expiresOn": "2026-12-17",
-    "room": "房型请询",
-    "breakfast": "双早",
-    "price": "2200",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-grand-hyatt-dec17-2026",
-    "hotel": "香港君悦酒店",
-    "englishName": "GRAND HYATT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-17"
-    ],
-    "expiresOn": "2026-12-17",
-    "room": "房型请询",
-    "breakfast": "双早",
-    "price": "2199",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-qianhai-jw-light-wing-dec17-2026",
-    "hotel": "深圳前海华侨城 JW 万豪酒店",
-    "englishName": "JW MARRIOTT SHENZHEN QIANHAI",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-17"
-    ],
-    "expiresOn": "2026-12-17",
-    "room": "光之翼大床房",
-    "breakfast": "双早",
-    "price": "1000",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "gz-nansha-lingnan-suite-dec18-2026",
     "hotel": "南沙岭南东方酒店",
     "englishName": "LN GARDEN HOTEL NANSHA",
@@ -154,60 +100,6 @@ export const hotelOffers: HotelOffer[] = [
     "room": "木棉花豪华套房 · 实名入住",
     "breakfast": "双早",
     "price": "799",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-w-sea-dec17-2026",
-    "hotel": "香港 W 酒店",
-    "englishName": "W HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-17"
-    ],
-    "expiresOn": "2026-12-17",
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "2420",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-holiday-inn-deluxe-dec17-2026",
-    "hotel": "香港金域假日酒店",
-    "englishName": "HOLIDAY INN GOLDEN MILE HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-17"
-    ],
-    "expiresOn": "2026-12-17",
-    "room": "豪华房",
-    "breakfast": "双早",
-    "price": "1650",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-regent-harbour-dec17-2026",
-    "hotel": "香港丽晶酒店",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-17"
-    ],
-    "expiresOn": "2026-12-17",
-    "room": "维港景房",
-    "breakfast": "双早",
-    "price": "3960",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
@@ -774,7 +666,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "国内其他",
     "homepage": true,
     "availableDates": [
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19"
     ],
@@ -784,7 +675,7 @@ export const hotelOffers: HotelOffer[] = [
     "price": "2530",
     "priceUnit": "人民币 / 晚（2晚起）",
     "status": "available",
-    "dateLabel": "12月17日至21日房期 · 至少连住2晚 · 两晚总价¥5,060"
+    "dateLabel": "12月18日或19日入住 · 至少连住2晚 · 两晚总价¥5,060"
   },
   {
     "id": "sy-mo-cuiyuan-dec19-2026",
@@ -1536,10 +1427,10 @@ export const hotelOffers: HotelOffer[] = [
     cityEnglish: "HONG KONG",
     region: "粤港澳",
     homepage: true,
-    checkIn: "2026-12-17",
+    checkIn: "2026-12-18",
     checkOut: "2026-12-19",
     expiresOn: "2026-12-18",
-    dateLabel: "12月17日入住至12月19日退房 · 可按晚拆订",
+    dateLabel: "12月18日入住 · 12月19日退房",
     room: "房型请询",
     breakfast: "双早",
     price: "1400",
@@ -1561,24 +1452,6 @@ export const hotelOffers: HotelOffer[] = [
     room: "房型请询",
     breakfast: "双早",
     price: "2200",
-    priceUnit: "人民币 / 晚",
-    status: "available",
-  },
-  {
-    id: "hk-the-hari-20261214",
-    hotel: "香港夏利酒店",
-    englishName: "THE HARI HONG KONG",
-    city: "香港",
-    cityEnglish: "HONG KONG",
-    region: "粤港澳",
-    homepage: true,
-    checkIn: "2026-12-17",
-    checkOut: "2026-12-18",
-    expiresOn: "2026-12-17",
-    dateLabel: "12月17日入住至12月18日退房 · 可按晚拆订",
-    room: "房型请询",
-    breakfast: "双早",
-    price: "1400",
     priceUnit: "人民币 / 晚",
     status: "available",
   },
