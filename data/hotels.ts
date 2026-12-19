@@ -111,44 +111,6 @@ export const hotelOffers: HotelOffer[] = [
     "recommendation": 106
   },
   {
-    "id": "gz-w-fantastic-nobf-dec18-2026",
-    "hotel": "广州W酒店",
-    "englishName": "W GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "奇幻套房",
-    "breakfast": "无早",
-    "price": "1858",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "featured": true,
-    "recommendation": 105
-  },
-  {
-    "id": "gz-w-fantastic-bf-dec18-2026",
-    "hotel": "广州W酒店",
-    "englishName": "W GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "奇幻套房",
-    "breakfast": "双早",
-    "price": "1968",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "sz-fairfield-dameisha-dec19-2026",
     "hotel": "深圳大梅沙万枫酒店",
     "englishName": "FAIRFIELD BY MARRIOTT SHENZHEN DAMEISHA",
@@ -268,7 +230,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-18",
       "2026-12-19"
     ],
     "expiresOn": "2026-12-19",
@@ -277,46 +238,10 @@ export const hotelOffers: HotelOffer[] = [
     "price": "1320",
     "priceUnit": "人民币 / 晚",
     "status": "available",
-    "dateLabel": "12月18日或19日入住 · 任选一晚",
+    "dateLabel": "12月19日入住 · 一晚",
     "featured": true,
     "recommendation": 99,
     "highlight": "香港亚博演出日住宿"
-  },
-  {
-    "id": "gz-nansha-lingnan-suite-dec18-2026",
-    "hotel": "南沙岭南东方酒店",
-    "englishName": "LN GARDEN HOTEL NANSHA",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "木棉花豪华套房 · 实名入住",
-    "breakfast": "双早",
-    "price": "799",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-regent-harbour-dec18-2026",
-    "hotel": "香港丽晶酒店",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "维港海景房",
-    "breakfast": "双早",
-    "price": "4730",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
   },
   {
     "id": "hk-regent-harbour-dec19-2026",
@@ -333,42 +258,6 @@ export const hotelOffers: HotelOffer[] = [
     "room": "维港海景房",
     "breakfast": "双早",
     "price": "4950",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-regent-harbour-no-breakfast-dec18-2026",
-    "hotel": "香港丽晶酒店",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "维港景房",
-    "breakfast": "无早",
-    "price": "4608",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-regent-superior-dec18-2026",
-    "hotel": "香港丽晶酒店",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "高级客房",
-    "breakfast": "无早",
-    "price": "3960",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
@@ -412,24 +301,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "hk-kerry-sea-king-dec18-2026",
-    "hotel": "香港嘉里酒店",
-    "englishName": "KERRY HOTEL HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "海景大床房",
-    "breakfast": "双早",
-    "price": "2750",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "hk-kerry-sea-king-dec18-20-2026",
     "hotel": "香港嘉里酒店",
     "englishName": "KERRY HOTEL HONG KONG",
@@ -446,42 +317,6 @@ export const hotelOffers: HotelOffer[] = [
     "dateLabel": "12月18日至20日房期 · 可订日期及计价请询"
   },
   {
-    "id": "hk-kimpton-sea-dec18-2026",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "2860",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-kimpton-premium-twin-dec18-2026",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "尊享双床房",
-    "breakfast": "双早",
-    "price": "3080",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "hk-kimpton-sea-dec19-2026",
     "hotel": "香港尖沙咀金普顿酒店",
     "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
@@ -496,24 +331,6 @@ export const hotelOffers: HotelOffer[] = [
     "room": "海景房",
     "breakfast": "双早",
     "price": "3190",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-grand-stanford-harbour-dec18-2026",
-    "hotel": "香港海景嘉福洲际酒店",
-    "englishName": "INTERCONTINENTAL GRAND STANFORD HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "维港大床房",
-    "breakfast": "双早",
-    "price": "2420",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
@@ -863,7 +680,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "国内其他",
     "homepage": true,
     "availableDates": [
-      "2026-12-18",
       "2026-12-19"
     ],
     "expiresOn": "2026-12-19",
@@ -872,7 +688,7 @@ export const hotelOffers: HotelOffer[] = [
     "price": "2530",
     "priceUnit": "人民币 / 晚（2晚起）",
     "status": "available",
-    "dateLabel": "12月18日或19日入住 · 至少连住2晚 · 两晚总价¥5,060"
+    "dateLabel": "12月19日入住 · 至少连住2晚 · 两晚总价¥5,060"
   },
   {
     "id": "sy-mo-cuiyuan-dec19-2026",
@@ -1326,7 +1142,6 @@ export const hotelOffers: HotelOffer[] = [
     "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
     "id": "hk-kimpton-select-nights-2026-12",
     "availableDates": [
-      "2026-12-18",
       "2026-12-23",
       "2026-12-29"
     ],
