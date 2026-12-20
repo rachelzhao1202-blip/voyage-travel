@@ -1211,3 +1211,4 @@ export const hotelOffers: HotelOffer[] = [
     homepage: true,
     status: "available",
   },
+];
