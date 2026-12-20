@@ -1247,7 +1247,7 @@ export const hotelOffers: HotelOffer[] = [
     "dateLabel": "12月31日入住 · 1月1日退房",
     "breakfast": "双早",
     "priceUnit": "人民币 / 晚",
-    "status": "available"
+    "status": "soldout"
   },
   {
     "id": "sanya-yalong-pullman-villa-dec30-2026",
