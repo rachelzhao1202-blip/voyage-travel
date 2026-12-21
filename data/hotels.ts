@@ -111,42 +111,6 @@ export const hotelOffers: HotelOffer[] = [
     "recommendation": 106
   },
   {
-    "id": "sz-airport-hyatt-airport-view-dec20-2026",
-    "hotel": "深圳机场凯悦酒店",
-    "englishName": "HYATT REGENCY SHENZHEN AIRPORT",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-20"
-    ],
-    "expiresOn": "2026-12-20",
-    "room": "空港景观大床房",
-    "breakfast": "双早",
-    "price": "680",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-airport-hyatt-suite-dec20-2026",
-    "hotel": "深圳机场凯悦酒店",
-    "englishName": "HYATT REGENCY SHENZHEN AIRPORT",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-20"
-    ],
-    "expiresOn": "2026-12-20",
-    "room": "套房",
-    "breakfast": "双早",
-    "price": "1099",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "sh-banyan-tree-bund-dec20-21-2026",
     "hotel": "上海外滩悦榕庄",
     "englishName": "BANYAN TREE SHANGHAI ON THE BUND",
@@ -155,7 +119,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "江浙沪",
     "homepage": true,
     "availableDates": [
-      "2026-12-20",
       "2026-12-21"
     ],
     "expiresOn": "2026-12-21",
@@ -164,92 +127,8 @@ export const hotelOffers: HotelOffer[] = [
     "price": "2199",
     "priceUnit": "人民币 / 晚",
     "status": "limited",
-    "dateLabel": "12月20日或21日入住 · 任选一晚",
+    "dateLabel": "12月21日入住 · 1晚",
     "stock": 1
-  },
-  {
-    "id": "hk-regent-superior-two-nights-dec18-2026",
-    "hotel": "香港丽晶酒店",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "高级客房",
-    "breakfast": "无早",
-    "price": "9733",
-    "priceUnit": "人民币 / 2晚总价",
-    "status": "available",
-    "checkIn": "2026-12-18",
-    "checkOut": "2026-12-20",
-    "dateLabel": "12月18日入住至20日退房 · 两晚打包"
-  },
-  {
-    "id": "hk-kerry-sea-king-dec18-20-2026",
-    "hotel": "香港嘉里酒店",
-    "englishName": "KERRY HOTEL HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "expiresOn": "2026-12-20",
-    "room": "海景大床房",
-    "breakfast": "双早",
-    "price": "2860",
-    "priceUnit": "人民币（计价请询）",
-    "status": "available",
-    "dateLabel": "12月18日至20日房期 · 可订日期及计价请询"
-  },
-  {
-    "id": "hk-rosewood-sea-dec18-20-2026",
-    "hotel": "香港瑰丽酒店",
-    "englishName": "ROSEWOOD HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "room": "雅尚海景房",
-    "breakfast": "无早",
-    "price": "6600",
-    "priceUnit": "人民币（计价请询）",
-    "status": "available",
-    "dateLabel": "12月18日至20日房期 · 可订日期及计价请询",
-    "expiresOn": "2026-12-20"
-  },
-  {
-    "id": "hk-w-sea-dec18-20-2026",
-    "hotel": "香港 W 酒店",
-    "englishName": "W HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "2640",
-    "priceUnit": "人民币（计价请询）",
-    "status": "available",
-    "dateLabel": "12月18日至20日房期 · 可订日期及计价请询",
-    "expiresOn": "2026-12-20"
-  },
-  {
-    "id": "hk-marco-polo-dec18-20-2026",
-    "hotel": "马哥孛罗香港酒店",
-    "englishName": "MARCO POLO HONGKONG HOTEL",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "room": "大床或双床（具体房型请询）",
-    "price": "1978",
-    "priceUnit": "人民币（计价请询）",
-    "status": "available",
-    "dateLabel": "12月18日至20日房期 · 可订日期及计价请询",
-    "expiresOn": "2026-12-20"
   },
   {
     "id": "gz-indigo-one-bedroom-dec26-2026",
@@ -490,27 +369,6 @@ export const hotelOffers: HotelOffer[] = [
     "checkIn": "2026-12-19",
     "checkOut": "2026-12-21",
     "dateLabel": "12月19日入住至21日退房 · 两晚打包"
-  },
-  {
-    "id": "sy-rosewood-deluxe-twin-dec18-2026",
-    "hotel": "三亚瑰丽酒店",
-    "englishName": "ROSEWOOD SANYA",
-    "city": "三亚",
-    "cityEnglish": "SANYA",
-    "region": "国内其他",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-18"
-    ],
-    "expiresOn": "2026-12-18",
-    "room": "豪华海景双床",
-    "breakfast": "双早",
-    "price": "6930",
-    "priceUnit": "人民币 / 2晚总价",
-    "status": "available",
-    "checkIn": "2026-12-18",
-    "checkOut": "2026-12-20",
-    "dateLabel": "12月18日入住至20日退房 · 两晚打包"
   },
   {
     "id": "sy-rosewood-deluxe-dec19-2026",
