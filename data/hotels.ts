@@ -63,81 +63,6 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
-    "id": "gz-jumeirah-dec21-2026",
-    "hotel": "广州卓美亚",
-    "englishName": "JUMEIRAH GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-21"
-    ],
-    "expiresOn": "2026-12-21",
-    "room": "大床",
-    "breakfast": "双早",
-    "price": "1528",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-ritz-dec21-2026",
-    "hotel": "深圳丽思卡尔顿",
-    "englishName": "THE RITZ-CARLTON, SHENZHEN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-21"
-    ],
-    "expiresOn": "2026-12-21",
-    "room": "豪华房",
-    "breakfast": "双早",
-    "price": "1538",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "实名入住"
-  },
-  {
-    "id": "sz-bay-doubletree-dec21-2026",
-    "hotel": "深圳湾希尔顿逸林",
-    "englishName": "DOUBLETREE BY HILTON SHENZHEN BAY",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-21"
-    ],
-    "expiresOn": "2026-12-21",
-    "room": "房型请询",
-    "breakfast": "无早",
-    "price": "550",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "实名入住"
-  },
-  {
-    "id": "sz-baoan-st-regis-dec21-2026",
-    "hotel": "深圳前海华侨城瑞吉",
-    "englishName": "THE ST. REGIS SHENZHEN BAO’AN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-21"
-    ],
-    "expiresOn": "2026-12-21",
-    "room": "尊优城景房",
-    "breakfast": "双早",
-    "price": "1868",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "实名入住"
-  },
-  {
     "id": "gz-rosewood-dec22-2026",
     "hotel": "广州瑰丽",
     "englishName": "ROSEWOOD GUANGZHOU",
@@ -422,26 +347,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available",
     "featured": true,
     "recommendation": 106
-  },
-  {
-    "id": "sh-banyan-tree-bund-dec20-21-2026",
-    "hotel": "上海外滩悦榕庄",
-    "englishName": "BANYAN TREE SHANGHAI ON THE BUND",
-    "city": "上海",
-    "cityEnglish": "SHANGHAI",
-    "region": "江浙沪",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-21"
-    ],
-    "expiresOn": "2026-12-21",
-    "room": "外滩全江景大床房",
-    "breakfast": "双早",
-    "price": "2199",
-    "priceUnit": "人民币 / 晚",
-    "status": "limited",
-    "dateLabel": "12月21日入住 · 1晚",
-    "stock": 1
   },
   {
     "id": "gz-indigo-one-bedroom-dec26-2026",
