@@ -62,25 +62,7 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 仅收录用户明确说“加入主页特价”的房源；其他资料保留在内部清单。
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
-  {
-    "id": "gz-rosewood-dec22-2026",
-    "hotel": "广州瑰丽",
-    "englishName": "ROSEWOOD GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-22"
-    ],
-    "expiresOn": "2026-12-22",
-    "room": "大床",
-    "breakfast": "单早",
-    "price": "2168",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
+ {
     "id": "sz-conrad-voucher-dec31-2026",
     "hotel": "深圳康莱德",
     "englishName": "CONRAD SHENZHEN",
