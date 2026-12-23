@@ -62,6 +62,31 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 仅收录用户明确说“加入主页特价”的房源；其他资料保留在内部清单。
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
+  {
+    "id": "jp-sapporo-hyatt-centric-feb04-11-2027",
+    "hotel": "札幌凯悦尚萃酒店",
+    "englishName": "HYATT CENTRIC SAPPORO",
+    "city": "札幌",
+    "cityEnglish": "SAPPORO",
+    "region": "海外",
+    "homepage": true,
+    "availableDates": [
+      "2027-02-04",
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-07",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11"
+    ],
+    "expiresOn": "2027-02-11",
+    "room": "大床或双床",
+    "breakfast": "无早",
+    "price": "1648",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
  {
     "id": "sz-conrad-voucher-dec31-2026",
     "hotel": "深圳康莱德",
