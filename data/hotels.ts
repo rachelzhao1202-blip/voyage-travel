@@ -63,6 +63,60 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-andaz-city-dec24-26-2026",
+    "hotel": "深圳湾安达仕",
+    "englishName": "ANDAZ SHENZHEN BAY",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "checkIn": "2026-12-24",
+    "checkOut": "2026-12-26",
+    "expiresOn": "2026-12-24",
+    "dateLabel": "12月24日入住 · 12月26日退房",
+    "room": "城景房",
+    "breakfast": "双早",
+    "price": "2450",
+    "region": "粤港澳",
+    "homepage": true,
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-regent-kowloon-suite-dec24-27-2026",
+    "hotel": "香港丽晶",
+    "englishName": "REGENT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "checkIn": "2026-12-24",
+    "checkOut": "2026-12-27",
+    "expiresOn": "2026-12-24",
+    "dateLabel": "12月24日入住 · 12月27日退房",
+    "room": "九龙套房大床",
+    "breakfast": "双早",
+    "price": "5220",
+    "region": "粤港澳",
+    "homepage": true,
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "gz-rosewood-king-dec23-2026",
+    "hotel": "广州瑰丽",
+    "englishName": "ROSEWOOD GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "availableDates": [
+      "2026-12-23"
+    ],
+    "expiresOn": "2026-12-23",
+    "room": "大床",
+    "breakfast": "单早",
+    "price": "2000",
+    "region": "粤港澳",
+    "homepage": true,
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "sanya-shangri-la-voucher-apr30-2027",
     "hotel": "三亚香格里拉",
     "englishName": "SHANGRI-LA SANYA",
