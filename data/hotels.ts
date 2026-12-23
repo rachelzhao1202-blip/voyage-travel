@@ -63,6 +63,42 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-conrad-bay-dec23-2026",
+    "hotel": "深圳康莱德",
+    "englishName": "CONRAD SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-23"
+    ],
+    "expiresOn": "2026-12-23",
+    "room": "湾景大床",
+    "breakfast": "无早",
+    "price": "1488",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "gz-rosewood-twin-dec23-2026",
+    "hotel": "广州瑰丽",
+    "englishName": "ROSEWOOD GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-23"
+    ],
+    "expiresOn": "2026-12-23",
+    "room": "双床",
+    "breakfast": "双早",
+    "price": "1950",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "jp-sapporo-hyatt-centric-feb04-11-2027",
     "hotel": "札幌凯悦尚萃酒店",
     "englishName": "HYATT CENTRIC SAPPORO",
