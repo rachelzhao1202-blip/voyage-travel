@@ -63,6 +63,22 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sanya-shangri-la-voucher-apr30-2027",
+    "hotel": "三亚香格里拉",
+    "englishName": "SHANGRI-LA SANYA",
+    "city": "三亚",
+    "cityEnglish": "SANYA",
+    "region": "国内其他",
+    "homepage": true,
+    "expiresOn": "2027-04-30",
+    "dateLabel": "两晚房券 · 周末可用 · 有效期至2027年4月30日 · 入住日期请先确认",
+    "room": "豪华房",
+    "breakfast": "双早",
+    "price": "1999",
+    "priceUnit": "人民币 / 两晚总价",
+    "status": "available"
+  },
+  {
     "id": "kr-hotel-pj-myeongdong-dec25-27-2026",
     "hotel": "首尔明洞PJ酒店",
     "englishName": "HOTEL PJ MYEONGDONG",
