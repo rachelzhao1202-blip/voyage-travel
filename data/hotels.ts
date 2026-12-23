@@ -63,6 +63,23 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "kr-hotel-pj-myeongdong-dec25-27-2026",
+    "hotel": "首尔明洞PJ酒店",
+    "englishName": "HOTEL PJ MYEONGDONG",
+    "city": "首尔",
+    "cityEnglish": "SEOUL",
+    "region": "海外",
+    "homepage": true,
+    "checkIn": "2026-12-25",
+    "checkOut": "2026-12-27",
+    "expiresOn": "2026-12-25",
+    "dateLabel": "12月25日入住 · 12月27日退房 · 两晚打包",
+    "room": "尊贵三人房",
+    "price": "4300",
+    "priceUnit": "人民币 / 两晚总价",
+    "status": "available"
+  },
+  {
     "id": "sz-conrad-bay-dec23-2026",
     "hotel": "深圳康莱德",
     "englishName": "CONRAD SHENZHEN",
