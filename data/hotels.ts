@@ -63,6 +63,24 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "th-phuket-hyatt-nye-dec31-jan03-2027",
+    "hotel": "普吉岛凯悦",
+    "englishName": "HYATT PHUKET",
+    "city": "普吉岛",
+    "cityEnglish": "PHUKET",
+    "region": "海外",
+    "homepage": true,
+    "checkIn": "2026-12-31",
+    "checkOut": "2027-01-03",
+    "expiresOn": "2026-12-31",
+    "dateLabel": "12月31日入住 · 1月3日退房 · 三晚打包",
+    "room": "大床房（早餐请询）",
+    "price": "8888",
+    "priceUnit": "人民币 / 三晚总价",
+    "highlight": "跨年少量房源 · 房态请询",
+    "status": "limited"
+  },
+  {
     "id": "sz-ritz-deluxe-voucher-mar2027",
     "hotel": "深圳丽思卡尔顿",
     "englishName": "THE RITZ-CARLTON, SHENZHEN",
