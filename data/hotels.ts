@@ -63,6 +63,25 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-ritz-executive-dec27-28-2026",
+    "hotel": "深圳丽思卡尔顿",
+    "englishName": "THE RITZ-CARLTON, SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "expiresOn": "2026-12-28",
+    "room": "行政豪华大床或双床（任选一晚）",
+    "breakfast": "双早",
+    "price": "1520",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "jp-risonare-atami-two-night-offer",
     "hotel": "星野集团 RISONARE 热海",
     "englishName": "HOSHINO RESORTS RISONARE ATAMI",
