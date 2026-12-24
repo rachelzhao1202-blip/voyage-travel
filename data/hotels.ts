@@ -63,6 +63,22 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-ritz-deluxe-voucher-mar2027",
+    "hotel": "深圳丽思卡尔顿",
+    "englishName": "THE RITZ-CARLTON, SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "expiresMonth": "2027-03",
+    "dateLabel": "房券有效期至2027年3月底 · 入住日期须视酒店房态预约",
+    "room": "豪华房",
+    "breakfast": "双早",
+    "price": "1299",
+    "priceUnit": "人民币 / 张（1晚）",
+    "status": "available"
+  },
+  {
     "id": "gz-window-crowne-dec24-2026",
     "hotel": "广州之窗皇冠假日",
     "englishName": "CROWNE PLAZA GUANGZHOU WINDOW",
