@@ -63,6 +63,21 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "jp-risonare-atami-two-night-offer",
+    "hotel": "星野集团 RISONARE 热海",
+    "englishName": "HOSHINO RESORTS RISONARE ATAMI",
+    "city": "热海",
+    "cityEnglish": "ATAMI",
+    "region": "海外",
+    "homepage": true,
+    "dateLabel": "须连住两晚 · 至少提前一周预订 · 具体房期请询",
+    "room": "高级日西式客房",
+    "breakfast": "双人早餐＋双人晚餐",
+    "price": "2000",
+    "priceUnit": "人民币 / 晚（两晚起）",
+    "status": "available"
+  },
+  {
     "id": "sz-andaz-city-dec24-26-2026",
     "hotel": "深圳湾安达仕",
     "englishName": "ANDAZ SHENZHEN BAY",
