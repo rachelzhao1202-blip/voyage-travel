@@ -99,24 +99,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "gz-rosewood-king-dec23-2026",
-    "hotel": "广州瑰丽",
-    "englishName": "ROSEWOOD GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "availableDates": [
-      "2026-12-23"
-    ],
-    "expiresOn": "2026-12-23",
-    "room": "大床",
-    "breakfast": "单早",
-    "price": "2000",
-    "region": "粤港澳",
-    "homepage": true,
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "sanya-shangri-la-voucher-apr30-2027",
     "hotel": "三亚香格里拉",
     "englishName": "SHANGRI-LA SANYA",
@@ -147,42 +129,6 @@ export const hotelOffers: HotelOffer[] = [
     "room": "尊贵三人房",
     "price": "4300",
     "priceUnit": "人民币 / 两晚总价",
-    "status": "available"
-  },
-  {
-    "id": "sz-conrad-bay-dec23-2026",
-    "hotel": "深圳康莱德",
-    "englishName": "CONRAD SHENZHEN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-23"
-    ],
-    "expiresOn": "2026-12-23",
-    "room": "湾景大床",
-    "breakfast": "无早",
-    "price": "1488",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "gz-rosewood-twin-dec23-2026",
-    "hotel": "广州瑰丽",
-    "englishName": "ROSEWOOD GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-23"
-    ],
-    "expiresOn": "2026-12-23",
-    "room": "双床",
-    "breakfast": "双早",
-    "price": "1950",
-    "priceUnit": "人民币 / 晚",
     "status": "available"
   },
   {
@@ -1067,7 +1013,6 @@ export const hotelOffers: HotelOffer[] = [
     "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
     "id": "hk-kimpton-select-nights-2026-12",
     "availableDates": [
-      "2026-12-23",
       "2026-12-29"
     ],
     "expiresOn": "2026-12-29",
