@@ -63,6 +63,24 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-langham-dec26-2026",
+    "hotel": "深圳东海朗廷",
+    "englishName": "THE LANGHAM, SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "房型请询",
+    "price": "988",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "房型及早餐请询"
+  },
+  {
     "id": "sh-portman-ritz-skyline-dec25-2026",
     "hotel": "上海波特曼丽思卡尔顿酒店",
     "englishName": "THE PORTMAN RITZ-CARLTON SHANGHAI",
