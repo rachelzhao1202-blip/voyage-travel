@@ -97,96 +97,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "gz-window-crowne-dec24-2026",
-    "hotel": "广州之窗皇冠假日",
-    "englishName": "CROWNE PLAZA GUANGZHOU WINDOW",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "大床",
-    "breakfast": "双早",
-    "price": "799",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-qianhai-lemeridien-dec24-2026",
-    "hotel": "深圳前海华侨城艾美",
-    "englishName": "LE MERIDIEN SHENZHEN QIANHAI",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "大床",
-    "breakfast": "双早",
-    "price": "980",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-venice-indigo-dec24-2026",
-    "hotel": "深圳威尼斯英迪格",
-    "englishName": "HOTEL INDIGO SHENZHEN VENICE",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "大床",
-    "breakfast": "双早",
-    "price": "1168",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-qianhai-fourpoints-dec24-2026",
-    "hotel": "深圳前海CBD福朋喜来登",
-    "englishName": "FOUR POINTS BY SHERATON SHENZHEN QIANHAI",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "大床",
-    "breakfast": "双早",
-    "price": "850",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-sahe-dec24-2026",
-    "hotel": "深圳萨和酒店",
-    "englishName": "SAHE HOTEL SHENZHEN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "大床",
-    "breakfast": "双早",
-    "price": "1428",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "sz-venice-indigo-dec25-2026",
     "hotel": "深圳威尼斯英迪格",
     "englishName": "HOTEL INDIGO SHENZHEN VENICE",
@@ -257,60 +167,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "bj-financial-street-ritz-dec24-2026",
-    "hotel": "北京金融街丽思卡尔顿",
-    "englishName": "THE RITZ-CARLTON BEIJING FINANCIAL STREET",
-    "city": "北京",
-    "cityEnglish": "BEIJING",
-    "region": "国内其他",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "豪华大床或双床（各一间）",
-    "breakfast": "双早",
-    "price": "1099",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-murray-n2-dec24-2026",
-    "hotel": "香港美利酒店（尼依格罗）",
-    "englishName": "THE MURRAY, HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "N2客房",
-    "breakfast": "双早",
-    "price": "3220",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-regent-seaview-dec24-2026",
-    "hotel": "香港丽晶",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "6960",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "hk-regent-superior-dec24-25-2026",
     "hotel": "香港丽晶",
     "englishName": "REGENT HONG KONG",
@@ -319,7 +175,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-25"
     ],
     "expiresOn": "2026-12-25",
@@ -338,7 +193,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-25"
     ],
     "expiresOn": "2026-12-25",
@@ -419,42 +273,6 @@ export const hotelOffers: HotelOffer[] = [
     "breakfast": "双人早餐＋双人晚餐",
     "price": "2000",
     "priceUnit": "人民币 / 晚（两晚起）",
-    "status": "available"
-  },
-  {
-    "id": "sz-andaz-city-dec24-26-2026",
-    "hotel": "深圳湾安达仕",
-    "englishName": "ANDAZ SHENZHEN BAY",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "checkIn": "2026-12-24",
-    "checkOut": "2026-12-26",
-    "expiresOn": "2026-12-24",
-    "dateLabel": "12月24日入住 · 12月26日退房",
-    "room": "城景房",
-    "breakfast": "双早",
-    "price": "2450",
-    "region": "粤港澳",
-    "homepage": true,
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-regent-kowloon-suite-dec24-27-2026",
-    "hotel": "香港丽晶",
-    "englishName": "REGENT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "checkIn": "2026-12-24",
-    "checkOut": "2026-12-27",
-    "expiresOn": "2026-12-24",
-    "dateLabel": "12月24日入住 · 12月27日退房",
-    "room": "九龙套房大床",
-    "breakfast": "双早",
-    "price": "5220",
-    "region": "粤港澳",
-    "homepage": true,
-    "priceUnit": "人民币 / 晚",
     "status": "available"
   },
   {
@@ -550,44 +368,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available",
     "featured": true,
     "recommendation": 119
-  },
-  {
-    "id": "gz-xanadu-dec24-2026",
-    "hotel": "广州香岚官洲洲至奢选",
-    "englishName": "VIGNETTE COLLECTION GUANGZHOU XANADU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "豪华江景大床",
-    "breakfast": "双早",
-    "price": "699",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "实名入住"
-  },
-  {
-    "id": "sz-langqi-dec24-2026",
-    "hotel": "深圳浪骑瞻云",
-    "englishName": "SHENZHEN LANGQI ZHANYUN RESORT",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "高级海景双床",
-    "breakfast": "双早",
-    "price": "499",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "实名入住"
   },
   {
     "id": "sz-baoan-st-regis-dec25-2026",
@@ -1031,24 +811,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "hk-kimpton-festive-202612-24-1",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-24"
-    ],
-    "expiresOn": "2026-12-24",
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "4560",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "hk-kimpton-festive-202612-25-2",
     "hotel": "香港尖沙咀金普顿酒店",
     "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
@@ -1092,7 +854,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
@@ -1111,7 +872,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
@@ -1166,7 +926,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
@@ -1185,7 +944,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
@@ -1240,7 +998,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
@@ -1296,7 +1053,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
@@ -1333,7 +1089,6 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-24",
       "2026-12-26"
     ],
     "expiresOn": "2026-12-26",
