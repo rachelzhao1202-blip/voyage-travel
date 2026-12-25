@@ -63,6 +63,42 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "gz-w-spectacular-dec25-2026",
+    "hotel": "广州W酒店",
+    "englishName": "W GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "壮美房",
+    "price": "1868"
+  },
+  {
+    "id": "gz-grand-hyatt-dec26-2026",
+    "hotel": "广州富力君悦酒店",
+    "englishName": "GRAND HYATT GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "大床房",
+    "price": "1528"
+  },
+  {
     "id": "hk-regent-harbour-dec25-26-2026",
     "hotel": "香港丽晶",
     "englishName": "REGENT HONG KONG",
@@ -320,7 +356,7 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-25"
     ],
     "expiresOn": "2026-12-25",
-    "room": "城景大床",
+    "room": "尊贵城景大床",
     "breakfast": "双早",
     "price": "1988",
     "priceUnit": "人民币 / 晚",
