@@ -63,6 +63,24 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sh-portman-ritz-skyline-dec25-2026",
+    "hotel": "上海波特曼丽思卡尔顿酒店",
+    "englishName": "THE PORTMAN RITZ-CARLTON SHANGHAI",
+    "city": "上海",
+    "cityEnglish": "SHANGHAI",
+    "region": "江浙沪",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-25"
+    ],
+    "expiresOn": "2026-12-25",
+    "room": "天际景观大床",
+    "breakfast": "双早",
+    "price": "1788",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "gz-w-spectacular-dec25-2026",
     "hotel": "广州W酒店",
     "englishName": "W GUANGZHOU",
