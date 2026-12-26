@@ -63,6 +63,137 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "gz-indigo-balcony-suite-dec26-2026",
+    "hotel": "广州海心沙英迪格酒店",
+    "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "阳台套房",
+    "breakfast": "双早",
+    "price": "2078",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "dg-intercontinental-deluxe-dec26-2026",
+    "hotel": "东莞洲际酒店",
+    "englishName": "INTERCONTINENTAL DONGGUAN",
+    "city": "东莞",
+    "cityEnglish": "DONGGUAN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "豪华房",
+    "breakfast": "双早",
+    "price": "850",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "bj-artyzen-habitat-suite-dec26-2026",
+    "hotel": "北京东直门雅辰悦居酒店",
+    "englishName": "ARTYZEN HABITAT DONGZHIMEN BEIJING",
+    "city": "北京",
+    "cityEnglish": "BEIJING",
+    "region": "国内其他",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "55平方米套房",
+    "breakfast": "双早",
+    "price": "650",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "实名入住 · 房态请询"
+  },
+  {
+    "id": "sz-qianhai-st-regis-bay-dec26-2026",
+    "hotel": "深圳前海华侨城瑞吉酒店",
+    "englishName": "THE ST. REGIS SHENZHEN BAO’AN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "豪华尊优湾景大床房",
+    "breakfast": "双早",
+    "price": "2858",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "实名入住 · 房态请询"
+  },
+  {
+    "id": "sz-qianhai-st-regis-city-dec26-2026",
+    "hotel": "深圳前海华侨城瑞吉酒店",
+    "englishName": "THE ST. REGIS SHENZHEN BAO’AN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "尊优城景大床房",
+    "breakfast": "双早",
+    "price": "2638",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "实名入住 · 房态请询"
+  },
+  {
+    "id": "sz-park-hyatt-city-dec26-2026",
+    "hotel": "深圳柏悦酒店",
+    "englishName": "PARK HYATT SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-26"
+    ],
+    "expiresOn": "2026-12-26",
+    "room": "城际美景大床房",
+    "breakfast": "双早",
+    "price": "2198",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "实名入住 · 房态请询"
+  },
+  {
+    "id": "gz-grand-hyatt-king-dec27-29-2026",
+    "hotel": "广州富力君悦酒店",
+    "englishName": "GRAND HYATT GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-27",
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "大床房",
+    "price": "788",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐请询 · 12月27日或29日入住"
+  },
+  {
     "id": "sz-langham-dec26-2026",
     "hotel": "深圳东海朗廷",
     "englishName": "THE LANGHAM, SHENZHEN",
