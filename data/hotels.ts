@@ -63,6 +63,42 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-jen-qianhai-dec29-2026",
+    "hotel": "深圳前海JEN酒店",
+    "englishName": "JEN SHENZHEN QIANHAI",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "大床房",
+    "price": "650"
+  },
+  {
+    "id": "sz-luohu-shangri-la-dec28-2026",
+    "hotel": "深圳罗湖香格里拉酒店",
+    "englishName": "SHANGRI-LA SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "availableDates": [
+      "2026-12-28"
+    ],
+    "expiresOn": "2026-12-28",
+    "room": "房型请询",
+    "price": "660"
+  },
+  {
     "id": "hk-ritz-harbour-suite-dec31-2026",
     "hotel": "香港丽思卡尔顿酒店",
     "englishName": "THE RITZ-CARLTON, HONG KONG",
