@@ -63,6 +63,62 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sh-westin-king-dec31-2026",
+    "hotel": "上海威斯汀酒店",
+    "englishName": "WESTIN SHANGHAI",
+    "city": "上海",
+    "cityEnglish": "SHANGHAI",
+    "region": "江浙沪",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "room": "大床房",
+    "breakfast": "无早",
+    "price": "1598",
+    "highlight": "具体门店及房态请询"
+  },
+  {
+    "id": "sh-sofitel-opera-suite-dec31-2026",
+    "hotel": "上海索菲特酒店",
+    "englishName": "SOFITEL SHANGHAI",
+    "city": "上海",
+    "cityEnglish": "SHANGHAI",
+    "region": "江浙沪",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "room": "歌剧套房",
+    "breakfast": "双早",
+    "price": "2408",
+    "highlight": "具体门店及房态请询"
+  },
+  {
+    "id": "bangkok-w-suite-dec30-jan4-2027",
+    "hotel": "曼谷W酒店",
+    "englishName": "W BANGKOK",
+    "city": "曼谷",
+    "cityEnglish": "BANGKOK",
+    "region": "海外",
+    "homepage": true,
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-04",
+    "expiresOn": "2026-12-30",
+    "room": "套房",
+    "price": "2208",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "dateLabel": "12月30日入住 · 1月4日退房（5晚）",
+    "highlight": "早餐及是否可拆请询"
+  },
+  {
     "id": "hk-conrad-seaview-king-dec31-2026",
     "hotel": "香港港丽康莱德酒店",
     "englishName": "CONRAD HONG KONG",
