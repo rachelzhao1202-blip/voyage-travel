@@ -63,8 +63,27 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-sheraton-seaview-twin-suite-dec31-2026",
+    "hotel": "香港喜来登酒店",
+    "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "73㎡大型海景双床套房（非正维港景）",
+    "breakfast": "双早",
+    "price": "7888",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "含延迟退房（时间请询） · 供应方反馈携程约¥29,000+"
+  },
+  {
     "id": "fs-shunde-hilton-jundahai-dec31-2026",
-    "hotel": "顺德海俊达希尔顿酒店",
+    "hotel": "佛山顺德海骏达希尔顿酒店",
     "englishName": "HILTON FOSHAN SHUNDE",
     "city": "佛山",
     "cityEnglish": "FOSHAN",
@@ -460,7 +479,7 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-31"
     ],
     "expiresOn": "2026-12-31",
-    "room": "豪华海景大床",
+    "room": "太子湾豪华大床",
     "breakfast": "双早",
     "price": "2748",
     "priceUnit": "人民币 / 晚",
