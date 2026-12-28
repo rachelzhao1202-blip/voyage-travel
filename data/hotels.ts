@@ -63,6 +63,98 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-ritz-harbour-suite-dec31-2026",
+    "hotel": "香港丽思卡尔顿酒店",
+    "englishName": "THE RITZ-CARLTON, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "维港海景套房 · 双人行政酒廊",
+    "breakfast": "双早",
+    "price": "17866",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "跨年房 · 房内观赏视线请询"
+  },
+  {
+    "id": "sz-marriott-nanshan-twin-dec28-2026",
+    "hotel": "深圳中洲万豪酒店",
+    "englishName": "SHENZHEN MARRIOTT HOTEL NANSHAN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-28"
+    ],
+    "expiresOn": "2026-12-28",
+    "room": "双床房",
+    "breakfast": "双早",
+    "price": "1518",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "供应方反馈官网已无房 · 实时房态请询"
+  },
+  {
+    "id": "sz-marriott-nanshan-open-suite-dec31-2026",
+    "hotel": "深圳中洲万豪酒店",
+    "englishName": "SHENZHEN MARRIOTT HOTEL NANSHAN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "开放套房",
+    "breakfast": "双早",
+    "price": "1878",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-crowne-plaza-world-exhibition-dec28-2026",
+    "hotel": "深圳国际会展中心皇冠假日酒店",
+    "englishName": "CROWNE PLAZA SHENZHEN WORLD EXHIBITION AND CONVENTION CENTER",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-28"
+    ],
+    "expiresOn": "2026-12-28",
+    "room": "大床房",
+    "breakfast": "无早",
+    "price": "450",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "zh-gongbei-hyatt-twin-dec28-2026",
+    "hotel": "珠海拱北凯悦",
+    "englishName": "珠海拱北凯悦",
+    "city": "珠海",
+    "cityEnglish": "ZHUHAI",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-28"
+    ],
+    "expiresOn": "2026-12-28",
+    "room": "双床房",
+    "breakfast": "双早",
+    "price": "650",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "hk-kowloon-shangri-nye-dec31-jan2-2027",
     "hotel": "九龙香格里拉酒店",
     "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
@@ -109,9 +201,10 @@ export const hotelOffers: HotelOffer[] = [
     "homepage": true,
     "availableDates": [
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
-    "expiresOn": "2026-12-29",
+    "expiresOn": "2026-12-30",
     "room": "海景房（早餐请询）",
     "price": "2990",
     "priceUnit": "人民币 / 晚",
