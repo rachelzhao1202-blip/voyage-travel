@@ -63,6 +63,114 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "fs-shunde-hilton-jundahai-dec31-2026",
+    "hotel": "顺德海俊达希尔顿酒店",
+    "englishName": "HILTON FOSHAN SHUNDE",
+    "city": "佛山",
+    "cityEnglish": "FOSHAN",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "双床房",
+    "breakfast": "双早",
+    "price": "499",
+    "priceUnit": "人民币 / 晚"
+  },
+  {
+    "id": "hk-holiday-inn-golden-mile-dec30-2026",
+    "hotel": "香港金域假日酒店",
+    "englishName": "HOLIDAY INN GOLDEN MILE HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "priceUnit": "人民币 / 晚",
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "房型请询",
+    "price": "2070",
+    "highlight": "早餐及房态请询"
+  },
+  {
+    "id": "hk-centric-king-twin-dec31-2026",
+    "hotel": "香港维港凯悦尚萃酒店",
+    "englishName": "HYATT CENTRIC VICTORIA HARBOUR HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "priceUnit": "人民币 / 晚",
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床或双床 · 房型请询",
+    "price": "2875",
+    "highlight": "早餐及房态请询"
+  },
+  {
+    "id": "hk-conrad-king-twin-dec31-2026",
+    "hotel": "香港港丽康莱德酒店",
+    "englishName": "CONRAD HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "priceUnit": "人民币 / 晚",
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床或双床 · 房型请询",
+    "price": "2875",
+    "highlight": "早餐及房态请询"
+  },
+  {
+    "id": "hk-regent-harbour-two-nights-dec30-2026",
+    "hotel": "香港丽晶酒店",
+    "englishName": "REGENT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "priceUnit": "人民币 / 两晚总价",
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-01",
+    "expiresOn": "2026-12-30",
+    "room": "维港海景房",
+    "price": "45600",
+    "dateLabel": "12月30日入住 · 1月1日退房",
+    "highlight": "两晚连住 · 早餐及房态请询"
+  },
+  {
+    "id": "hk-regent-harbour-suite-two-nights-dec30-2026",
+    "hotel": "香港丽晶酒店",
+    "englishName": "REGENT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "status": "available",
+    "priceUnit": "人民币 / 两晚总价",
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-01",
+    "expiresOn": "2026-12-30",
+    "room": "维港海景套房",
+    "price": "60000",
+    "dateLabel": "12月30日入住 · 1月1日退房",
+    "highlight": "两晚连住 · 早餐及房态请询"
+  },
+  {
     "id": "sh-westin-king-dec31-2026",
     "hotel": "上海威斯汀酒店",
     "englishName": "WESTIN SHANGHAI",
@@ -1281,10 +1389,10 @@ export const hotelOffers: HotelOffer[] = [
     "checkIn": "2026-12-31",
     "checkOut": "2027-01-01",
     "dateLabel": "12月31日入住 · 1月1日退房",
-    "priceUnit": "起 / 晚",
+    "priceUnit": "人民币 / 晚",
     "id": "hk-kimpton-nye-fireworks-2026-12-31",
     "room": "烟花房 · 房型、观赏视线及早餐请询",
-    "price": "14300"
+    "price": "15600"
   },
   {
     "id": "hk-regent-harbour-2026-12-31",
