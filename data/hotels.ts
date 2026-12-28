@@ -63,6 +63,25 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-conrad-seaview-king-dec31-2026",
+    "hotel": "香港港丽康莱德酒店",
+    "englishName": "CONRAD HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "海景大床房",
+    "breakfast": "双早",
+    "price": "8166",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "跨年海景房 · 烟花视角请询"
+  },
+  {
     "id": "sz-jen-qianhai-dec29-2026",
     "hotel": "深圳前海JEN酒店",
     "englishName": "JEN SHENZHEN QIANHAI",
