@@ -63,6 +63,25 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-shekou-hilton-nanhai-dec29-2026",
+    "hotel": "深圳蛇口希尔顿南海酒店",
+    "englishName": "HILTON SHENZHEN SHEKOU NANHAI",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "房型请询",
+    "breakfast": "无早",
+    "price": "699",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "今晚尾房 · 床型及房态请询"
+  },
+  {
     "id": "hk-sheraton-executive-city-king-dec29-2026",
     "hotel": "香港喜来登酒店",
     "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
