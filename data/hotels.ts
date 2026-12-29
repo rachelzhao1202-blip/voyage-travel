@@ -63,6 +63,25 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "bj-sanlitun-intercontinental-exec-suite-dec29-2026",
+    "hotel": "北京三里屯洲际酒店",
+    "englishName": "INTERCONTINENTAL BEIJING SANLITUN",
+    "city": "北京",
+    "cityEnglish": "BEIJING",
+    "region": "国内其他",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "90㎡行政套房",
+    "breakfast": "含早餐",
+    "price": "2528",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐份数及行政礼遇请询"
+  },
+  {
     "id": "hk-centric-jan01-2027-no-bf",
     "hotel": "香港维港凯悦尚萃酒店",
     "englishName": "HYATT CENTRIC VICTORIA HARBOUR HONG KONG",
