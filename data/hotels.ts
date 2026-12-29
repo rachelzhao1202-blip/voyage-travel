@@ -63,6 +63,79 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "gz-tianhe-hilton-deluxe-king-dec31-2026",
+    "hotel": "广州天河希尔顿酒店",
+    "englishName": "HILTON GUANGZHOU TIANHE",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "豪华大床房",
+    "breakfast": "双早",
+    "price": "1010",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-luohu-shangrila-deluxe-dec29-2026",
+    "hotel": "深圳罗湖香格里拉酒店",
+    "englishName": "SHANGRI-LA SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "豪华房",
+    "breakfast": "双早",
+    "price": "650",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kimpton-essential-dec30-2026",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "酷享房",
+    "breakfast": "双早",
+    "price": "3360",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "床型及景观请询"
+  },
+  {
+    "id": "hk-conrad-king-dec31-2026",
+    "hotel": "香港港丽康莱德酒店",
+    "englishName": "CONRAD HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房 · 房型请询",
+    "price": "3000",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及房态请询"
+  },
+  {
     "id": "sz-huafa-jw-marriott-exec-king-dec29-2026",
     "hotel": "深圳华发JW万豪酒店",
     "englishName": "JW MARRIOTT HOTEL SHENZHEN SNOW WORLD",
@@ -648,7 +721,7 @@ export const hotelOffers: HotelOffer[] = [
     ],
     "expiresOn": "2026-12-30",
     "room": "房型请询",
-    "price": "2070",
+    "price": "2160",
     "highlight": "早餐及房态请询"
   },
   {
@@ -666,7 +739,7 @@ export const hotelOffers: HotelOffer[] = [
     ],
     "expiresOn": "2026-12-31",
     "room": "大床房 · 房型请询",
-    "price": "2875",
+    "price": "3000",
     "highlight": "早餐及房态请询"
   },
   {
@@ -683,7 +756,7 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-31"
     ],
     "expiresOn": "2026-12-31",
-    "room": "大床或双床 · 房型请询",
+    "room": "双床房 · 房型请询",
     "price": "2875",
     "highlight": "早餐及房态请询"
   },
