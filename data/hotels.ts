@@ -63,6 +63,25 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sanya-haitang-bay-crowne-plaza-seaview-dec29-2026",
+    "hotel": "三亚海棠湾仁恒皇冠假日度假酒店",
+    "englishName": "CROWNE PLAZA SANYA HAITANG BAY RESORT",
+    "city": "三亚",
+    "cityEnglish": "SANYA",
+    "region": "国内其他",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "1988",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "今晚尾房 · 客人临时转让 · 床型及入住流程请询"
+  },
+  {
     "id": "gz-tianhe-hilton-deluxe-king-dec31-2026",
     "hotel": "广州天河希尔顿酒店",
     "englishName": "HILTON GUANGZHOU TIANHE",
