@@ -63,6 +63,26 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-luohu-st-regis-skyline-dec29-2026",
+    "hotel": "深圳瑞吉酒店（罗湖）",
+    "englishName": "THE ST. REGIS SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "天际大床",
+    "breakfast": "双早",
+    "price": "1099",
+    "priceUnit": "人民币 / 晚",
+    "status": "limited",
+    "stock": 1,
+    "highlight": "仅1间尾房 · 供应方称酒店已满房 · 同住人方式办理入住，具体流程请先确认"
+  },
+  {
     "id": "bj-sanlitun-intercontinental-exec-suite-dec29-2026",
     "hotel": "北京三里屯洲际酒店",
     "englishName": "INTERCONTINENTAL BEIJING SANLITUN",
