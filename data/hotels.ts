@@ -63,6 +63,43 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-sheraton-executive-city-king-dec29-2026",
+    "hotel": "香港喜来登酒店",
+    "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
+    "room": "行政城景大床房",
+    "price": "1955",
+    "highlight": "行政礼遇及具体入住方式请询",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-w-seaview-king-dec29-2026",
+    "hotel": "香港W酒店",
+    "englishName": "W HONG KONG",
+    "room": "上佳海景大床房",
+    "price": "2990",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "sanya-haitang-bay-crowne-plaza-seaview-dec29-2026",
     "hotel": "三亚海棠湾仁恒皇冠假日度假酒店",
     "englishName": "CROWNE PLAZA SANYA HAITANG BAY RESORT",
