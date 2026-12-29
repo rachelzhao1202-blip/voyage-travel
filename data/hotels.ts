@@ -63,6 +63,357 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-huafa-jw-marriott-exec-king-dec29-2026",
+    "hotel": "深圳华发JW万豪酒店",
+    "englishName": "JW MARRIOTT HOTEL SHENZHEN SNOW WORLD",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "行政大床房",
+    "breakfast": "双早",
+    "price": "950",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "深圳前海冰雪世界 · 12月新开业酒店 · 行政礼遇及房态请询"
+  },
+  {
+    "id": "hk-sheraton-king-dec29-2026",
+    "hotel": "香港喜来登酒店",
+    "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-29"
+    ],
+    "expiresOn": "2026-12-29",
+    "room": "大床房",
+    "breakfast": "含早餐",
+    "price": "2185",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐份数、房型及房态请询"
+  },
+  {
+    "id": "hk-grand-hyatt-harbour-twin-dec30-jan01-2027",
+    "hotel": "香港君悦酒店",
+    "englishName": "GRAND HYATT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "expiresOn": "2026-12-30",
+    "room": "海景双床房",
+    "breakfast": "双早",
+    "price": "25800",
+    "priceUnit": "人民币 / 两晚总价",
+    "status": "limited",
+    "stock": 1,
+    "highlight": "供应方称最后一间跨年房 · 两晚连住 · 房内烟花视角请询",
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-01",
+    "dateLabel": "12月30日入住 · 1月1日退房"
+  },
+  {
+    "id": "hk-renaissance-sea-dec30-2026",
+    "hotel": "香港万丽海景酒店",
+    "englishName": "RENAISSANCE HONG KONG HARBOUR VIEW HOTEL",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "2760",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-marco-polo-prince-superior-dec30-2026",
+    "hotel": "香港马哥孛罗太子酒店",
+    "englishName": "PRINCE HOTEL, MARCO POLO",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "高级房",
+    "breakfast": "无早",
+    "price": "1610",
+    "priceUnit": "人民币 / 晚",
+    "status": "limited",
+    "stock": 3,
+    "highlight": "3间 · 房卡方式入住，具体流程请确认"
+  },
+  {
+    "id": "hk-park-lane-king-dec31-2026",
+    "hotel": "香港柏宁酒店，傲途格精选",
+    "englishName": "THE PARK LANE HONG KONG, AUTOGRAPH COLLECTION",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "3335",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "供应方称酒廊可观赏烟花，酒廊资格与视角请确认"
+  },
+  {
+    "id": "hk-park-lane-executive-twin-dec31-2026",
+    "hotel": "香港柏宁酒店，傲途格精选",
+    "englishName": "THE PARK LANE HONG KONG, AUTOGRAPH COLLECTION",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "行政双床房",
+    "breakfast": "双早",
+    "price": "3720",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "供应方称酒廊可观赏烟花，酒廊资格与视角请确认"
+  },
+  {
+    "id": "hk-courtyard-shatin-twin-dec31-2026",
+    "hotel": "香港沙田万怡酒店",
+    "englishName": "COURTYARD BY MARRIOTT HONG KONG SHA TIN",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "双床房",
+    "breakfast": "双早",
+    "price": "1941",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-st-regis-king-dec31-2026",
+    "hotel": "香港瑞吉酒店",
+    "englishName": "THE ST. REGIS HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "7500",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-centric-twin-dec31-2026",
+    "hotel": "香港维港凯悦尚萃酒店",
+    "englishName": "HYATT CENTRIC VICTORIA HARBOUR HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "双床房",
+    "price": "3091",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及房态请询"
+  },
+  {
+    "id": "hk-island-shangri-city-king-dec31-2026",
+    "hotel": "港岛香格里拉",
+    "englishName": "ISLAND SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "豪华城景大床",
+    "price": "5026",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及房态请询"
+  },
+  {
+    "id": "hk-jw-marriott-partial-harbour-king-dec31-2026",
+    "hotel": "香港JW万豪酒店",
+    "englishName": "JW MARRIOTT HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "局部港景大床",
+    "price": "6826",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及房态请询"
+  },
+  {
+    "id": "hk-sheraton-harbour-king-dec31-2026",
+    "hotel": "香港喜来登酒店",
+    "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "海景大床",
+    "price": "13066",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "跨年房 · 房内烟花视角、早餐及房态请询"
+  },
+  {
+    "id": "hk-mira-inner-garden-king-dec31-2026",
+    "hotel": "香港美丽华酒店",
+    "englishName": "THE MIRA HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "内园景大床",
+    "breakfast": "双早",
+    "price": "4426",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-mira-studio-dec31-2026",
+    "hotel": "香港美丽华酒店",
+    "englishName": "THE MIRA HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "开放式客房",
+    "breakfast": "双早",
+    "price": "4306",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-motto-soho-king-dec31-2026",
+    "hotel": "香港苏豪希尔顿摩庭酒店",
+    "englishName": "MOTTO BY HILTON HONG KONG SOHO",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "2760",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "mo-parisian-tower-king-dec31-2026",
+    "hotel": "澳门巴黎人酒店",
+    "englishName": "THE PARISIAN MACAO",
+    "city": "澳门",
+    "cityEnglish": "MACAO",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "塔景大床房",
+    "price": "3308",
+    "priceUnit": "人民币 / 晚",
+    "status": "limited",
+    "stock": 1,
+    "highlight": "仅1间 · 早餐及房内烟花视角请询"
+  },
+  {
+    "id": "hk-grand-hyatt-king-jan01-2027",
+    "hotel": "香港君悦酒店",
+    "englishName": "GRAND HYATT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "3706",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-sheraton-city-king-jan01-2027",
+    "hotel": "香港喜来登酒店",
+    "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "城景大床",
+    "breakfast": "双早",
+    "price": "4186",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "sz-luohu-st-regis-skyline-dec29-2026",
     "hotel": "深圳瑞吉酒店（罗湖）",
     "englishName": "THE ST. REGIS SHENZHEN",
@@ -314,7 +665,7 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-31"
     ],
     "expiresOn": "2026-12-31",
-    "room": "大床或双床 · 房型请询",
+    "room": "大床房 · 房型请询",
     "price": "2875",
     "highlight": "早餐及房态请询"
   },
