@@ -63,6 +63,80 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-yantian-hyatt-dec30-2026",
+    "hotel": "深圳盐田凯悦酒店",
+    "englishName": "HYATT REGENCY SHENZHEN YANTIAN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "房型请询",
+    "breakfast": "双早",
+    "price": "500",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-luohu-kapok-dec30-2026",
+    "hotel": "深圳罗湖木棉花酒店",
+    "englishName": "KAPOK SHENZHEN LUOHU",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "房型请询",
+    "breakfast": "早餐请询",
+    "price": "500",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-luohu-port-hilton-garden-king-dec30-2026",
+    "hotel": "深圳罗湖口岸希尔顿花园酒店",
+    "englishName": "HILTON GARDEN INN SHENZHEN LUOHU PORT",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "500",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-xiangmihu-ic-deluxe-dec30-2026",
+    "hotel": "深圳国际交流中心洲际酒店（香蜜湖）",
+    "englishName": "INTERCONTINENTAL SHENZHEN ICSZ",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "豪华房或豪华城景房",
+    "breakfast": "双早",
+    "price": "2199",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "referencePrice": "2900+",
+    "highlight": "具体房型及平台参考价请以确认结果为准"
+  },
+  {
     "id": "gz-indigo-balcony-suite-dec30-2026",
     "hotel": "广州海心沙英迪格酒店",
     "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
@@ -110,12 +184,12 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-30"
     ],
     "expiresOn": "2026-12-30",
-    "room": "湾景房",
-    "breakfast": "无早",
-    "price": "950",
+    "room": "湾景大床房",
+    "breakfast": "早餐请询",
+    "price": "1000",
     "priceUnit": "人民币 / 晚",
     "status": "available",
-    "highlight": "具体门店、床型及房态请询"
+    "highlight": "具体门店、早餐及房态请询"
   },
   {
     "id": "sz-bay-renaissance-city-dec30-2026",
