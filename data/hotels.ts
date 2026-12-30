@@ -63,6 +63,42 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "gz-indigo-balcony-suite-dec30-2026",
+    "hotel": "广州海心沙英迪格酒店",
+    "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "room": "阳台套房",
+    "price": "1299"
+  },
+  {
+    "id": "gz-indigo-tower-view-suite-dec30-2026",
+    "hotel": "广州海心沙英迪格酒店",
+    "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "room": "塔景套房",
+    "price": "1399"
+  },
+  {
     "id": "sz-qianhai-jw-marriott-bay-dec30-2026",
     "hotel": "深圳前海JW万豪酒店",
     "englishName": "JW MARRIOTT SHENZHEN QIANHAI",
