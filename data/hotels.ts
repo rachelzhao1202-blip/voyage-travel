@@ -63,6 +63,135 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-courtyard-harbour-king-dec31-2026",
+    "hotel": "香港万怡酒店（西营盘）",
+    "englishName": "COURTYARD BY MARRIOTT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "港景大床",
+    "breakfast": "双早",
+    "price": "2184",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体门店及房内景观请询"
+  },
+  {
+    "id": "sz-xiangmihu-ic-no-breakfast-dec30-2026",
+    "hotel": "深圳国际交流中心洲际酒店（香蜜湖）",
+    "englishName": "INTERCONTINENTAL SHENZHEN WECC XIANGMIHU",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "房型请询",
+    "breakfast": "无早",
+    "price": "1099",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-bay-renaissance-bay-dec31-2026",
+    "hotel": "深圳湾万丽酒店",
+    "englishName": "RENAISSANCE SHENZHEN BAY HOTEL",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "湾景房",
+    "price": "1750",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及床型请询"
+  },
+  {
+    "id": "sz-grand-hyatt-jan01-02-2027",
+    "hotel": "深圳君悦酒店",
+    "englishName": "GRAND HYATT SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01",
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "房型请询",
+    "price": "1430",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及床型请询"
+  },
+  {
+    "id": "sz-bay-renaissance-jan01-2027",
+    "hotel": "深圳湾万丽酒店",
+    "englishName": "RENAISSANCE SHENZHEN BAY HOTEL",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "房型请询",
+    "price": "1430",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及床型请询"
+  },
+  {
+    "id": "hk-tsim-sha-tsui-hyatt-king-dec31-2026",
+    "hotel": "香港尖沙咀凯悦酒店",
+    "englishName": "HYATT REGENCY HONG KONG TSIM SHA TSUI",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "3840",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kerry-deluxe-sea-dec31-2026",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "豪华海景房",
+    "breakfast": "双早",
+    "price": "6000",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "代客转让 · 床型及房态请询"
+  },
+  {
     "id": "sz-kapok-unspecified-king-dec30-2026",
     "hotel": "深圳木棉花酒店（门店请询）",
     "englishName": "KAPOK SHENZHEN",
