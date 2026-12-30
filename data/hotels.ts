@@ -63,6 +63,45 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-grand-hyatt-deluxe-sea-dec31-2026",
+    "hotel": "香港君悦酒店",
+    "englishName": "GRAND HYATT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "room": "豪华海景房",
+    "price": "19200",
+    "highlight": "实际床型、房态请询"
+  },
+  {
+    "id": "hk-conrad-deluxe-king-breakfast-cutoff-dec31-2026",
+    "hotel": "香港港丽康莱德酒店",
+    "englishName": "CONRAD HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "breakfast": "双早",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "room": "豪华大床房",
+    "price": "6600",
+    "expiresAt": "2026-12-31T00:00:00+08:00",
+    "highlight": "供应方限今晚24:00前出售 · 酒廊资格及观景视角请确认"
+  },
+  {
     "id": "hk-courtyard-harbour-king-dec31-2026",
     "hotel": "香港万怡酒店（西营盘）",
     "englishName": "COURTYARD BY MARRIOTT HONG KONG",
@@ -84,7 +123,7 @@ export const hotelOffers: HotelOffer[] = [
   {
     "id": "sz-xiangmihu-ic-no-breakfast-dec30-2026",
     "hotel": "深圳国际交流中心洲际酒店（香蜜湖）",
-    "englishName": "INTERCONTINENTAL SHENZHEN WECC XIANGMIHU",
+    "englishName": "INTERCONTINENTAL SHENZHEN ICSZ",
     "city": "深圳",
     "cityEnglish": "SHENZHEN",
     "region": "粤港澳",
