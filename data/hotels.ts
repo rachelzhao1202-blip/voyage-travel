@@ -63,6 +63,25 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-le-meridien-cyberport-nye-dec31-2026",
+    "hotel": "香港数码港艾美酒店",
+    "englishName": "LE MERIDIEN HONG KONG, CYBERPORT",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床或双床 · 随机升级",
+    "breakfast": "含早餐",
+    "price": "2989",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "12月31日入住 · 1月1日退房 · 升级房型及早餐份数请询"
+  },
+  {
     "id": "hk-conrad-seaview-twin-dec31-2026",
     "hotel": "香港港丽康莱德酒店",
     "englishName": "CONRAD HONG KONG",
