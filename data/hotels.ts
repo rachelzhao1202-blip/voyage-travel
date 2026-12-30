@@ -63,6 +63,24 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-rosewood-harbour-dec30-jan02-2027",
+    "hotel": "香港瑰丽酒店",
+    "englishName": "ROSEWOOD HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-02",
+    "expiresOn": "2026-12-30",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "34800",
+    "priceUnit": "人民币 / 三晚总价",
+    "status": "available",
+    "highlight": "实名预订，可查订单 · 三晚连住"
+  },
+  {
     "id": "sz-yantian-hyatt-dec30-2026",
     "hotel": "深圳盐田凯悦酒店",
     "englishName": "HYATT REGENCY SHENZHEN YANTIAN",
@@ -981,7 +999,7 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available",
     "checkIn": "2026-12-31",
     "checkOut": "2027-01-02",
-    "highlight": "12月31日入住至1月2日退房 · 实名入住"
+    "highlight": "12月31日入住至1月2日退房 · 实名入住 · 含100美元礼遇（具体用途及房内景观请询）"
   },
   {
     "id": "hk-mandarin-harbour-nye-dec31-2026",
