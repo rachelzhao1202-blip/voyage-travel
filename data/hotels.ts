@@ -63,6 +63,116 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-kapok-unspecified-king-dec30-2026",
+    "hotel": "深圳木棉花酒店（门店请询）",
+    "englishName": "KAPOK SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "600",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "供货描述为凯悦臻选 · 具体门店、品牌及房态请询"
+  },
+  {
+    "id": "sz-qianhai-le-meridien-king-dec31-2026",
+    "hotel": "深圳前海华侨城艾美酒店",
+    "englishName": "LE MERIDIEN SHENZHEN BAO'AN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "1100",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-qianhai-oct-jw-marriott-twin-dec31-2026",
+    "hotel": "深圳前海华侨城JW万豪酒店",
+    "englishName": "JW MARRIOTT SHENZHEN QIANHAI",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "双床房",
+    "breakfast": "双早",
+    "price": "1510",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体门店及房态请询"
+  },
+  {
+    "id": "hk-jw-marriott-partial-harbour-twin-dec31-2026",
+    "hotel": "香港JW万豪酒店",
+    "englishName": "JW MARRIOTT HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "局部港景双床房",
+    "breakfast": "早餐请询",
+    "price": "6360",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "gz-baiyun-marriott-executive-suite-jan01-2027",
+    "hotel": "广州白云万豪酒店",
+    "englishName": "GUANGZHOU MARRIOTT HOTEL BAIYUN",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "行政套房",
+    "breakfast": "双早",
+    "price": "1308",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-hari-king-dec30-2026",
+    "hotel": "洲至奢选香港夏利酒店",
+    "englishName": "THE HARI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-30"
+    ],
+    "expiresOn": "2026-12-30",
+    "room": "大床房",
+    "breakfast": "无早",
+    "price": "1711",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "hk-le-meridien-cyberport-nye-dec31-2026",
     "hotel": "香港数码港艾美酒店",
     "englishName": "LE MERIDIEN HONG KONG, CYBERPORT",
@@ -582,7 +692,7 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-30"
     ],
     "expiresOn": "2026-12-30",
-    "room": "豪华房或豪华城景房",
+    "room": "豪华城景大床房",
     "breakfast": "双早",
     "price": "2199",
     "priceUnit": "人民币 / 晚",
