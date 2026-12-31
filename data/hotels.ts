@@ -63,6 +63,192 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-marriott-nanshan-bay-king-dec31-2026",
+    "hotel": "深圳中洲万豪酒店",
+    "englishName": "SHENZHEN MARRIOTT HOTEL NANSHAN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "湾景大床",
+    "breakfast": "双早",
+    "price": "2038",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-qianhai-jw-light-wing-wheel-suite-dec31-2026",
+    "hotel": "深圳前海华侨城JW万豪酒店（光之翼）",
+    "englishName": "JW MARRIOTT HOTEL SHENZHEN BAO'AN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "90㎡摩天轮套房",
+    "breakfast": "早餐请询",
+    "price": "2250",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体面积及景观以确认单为准"
+  },
+  {
+    "id": "sz-nanshan-shangri-la-deluxe-city-jan01-2027",
+    "hotel": "深圳南山香格里拉酒店",
+    "englishName": "SHANGRI-LA SHENZHEN NANSHAN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "豪华城景房",
+    "breakfast": "双早",
+    "price": "2418",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-ritz-elegant-king-jan01-03-2027",
+    "hotel": "深圳丽思卡尔顿酒店",
+    "englishName": "THE RITZ-CARLTON SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "expiresOn": "2027-01-01",
+    "room": "雅致大床",
+    "breakfast": "双早",
+    "price": "4398",
+    "priceUnit": "人民币 / 两晚总价",
+    "status": "available",
+    "highlight": "两晚连住 · 房态请询",
+    "checkIn": "2027-01-01",
+    "checkOut": "2027-01-03",
+    "dateLabel": "1月1日入住 · 1月3日退房 · 两晚连住"
+  },
+  {
+    "id": "hk-kerry-sea-king-dec31-2026",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "海景大床",
+    "breakfast": "双早",
+    "price": "5400",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-sheraton-large-sea-twin-suite-dec31-2026",
+    "hotel": "香港喜来登酒店",
+    "englishName": "SHERATON HONG KONG HOTEL & TOWERS",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "73㎡大型海景双床套房（非正维港景）",
+    "breakfast": "双早",
+    "price": "7888",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "延迟退房及具体海景、面积以确认单为准"
+  },
+  {
+    "id": "hk-hari-basic-king-dec31-2026",
+    "hotel": "洲至奢选香港夏利酒店",
+    "englishName": "THE HARI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "基础大床",
+    "breakfast": "早餐请询",
+    "price": "3321",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "gz-four-seasons-panoramic-tower-king-dec31-2026",
+    "hotel": "广州四季酒店",
+    "englishName": "FOUR SEASONS HOTEL GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "广州塔全景大床",
+    "breakfast": "双早",
+    "price": "5330",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "实际景观及房态请询"
+  },
+  {
+    "id": "hk-kimpton-central-harbour-dec31-2026",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "中央维港景观房",
+    "breakfast": "早餐请询",
+    "price": "32400",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体房型、床型及景观请询"
+  },
+  {
+    "id": "hk-tung-chung-four-points-dec31-2026",
+    "hotel": "香港东涌福朋喜来登酒店",
+    "englishName": "FOUR POINTS BY SHERATON HONG KONG TUNG CHUNG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "房型请询",
+    "breakfast": "含早",
+    "price": "1208",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐份数及床型请询"
+  },
+  {
     "id": "hk-renaissance-superior-harbour-suite-dec31-2026",
     "hotel": "香港万丽海景酒店",
     "englishName": "RENAISSANCE HONG KONG HARBOUR VIEW HOTEL",
@@ -167,10 +353,10 @@ export const hotelOffers: HotelOffer[] = [
     "expiresOn": "2027-01-01",
     "room": "海景大床",
     "breakfast": "早餐请询",
-    "price": "3219",
-    "priceUnit": "人民币 / 晚",
+    "price": "",
+    "priceUnit": "计价请询",
     "status": "available",
-    "highlight": "具体房期、早餐及是否可拆请询",
+    "highlight": "连住价格、准确房期、计价单位、早餐及是否可拆请询",
     "checkIn": "2027-01-01",
     "checkOut": "2027-01-03",
     "dateLabel": "1月1日至3日 · 具体入住、退房及是否可拆请询"
@@ -923,9 +1109,9 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-31"
     ],
     "expiresOn": "2026-12-31",
-    "room": "双床房",
+    "room": "城景双床房",
     "breakfast": "双早",
-    "price": "1941",
+    "price": "2056",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
