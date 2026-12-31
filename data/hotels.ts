@@ -63,6 +63,246 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "hk-renaissance-superior-harbour-suite-dec31-2026",
+    "hotel": "香港万丽海景酒店",
+    "englishName": "RENAISSANCE HONG KONG HARBOUR VIEW HOTEL",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "高级维港景套房（41楼）",
+    "breakfast": "早餐请询",
+    "price": "29866",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "实际楼层、房型及景观以确认单为准"
+  },
+  {
+    "id": "hk-tsim-sha-tsui-hyatt-king-no-breakfast-dec31-2026",
+    "hotel": "香港尖沙咀凯悦酒店",
+    "englishName": "HYATT REGENCY HONG KONG TSIM SHA TSUI",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "大床房",
+    "breakfast": "无早",
+    "price": "3840",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "客名入住"
+  },
+  {
+    "id": "hk-renaissance-executive-king-dec31-2026",
+    "hotel": "香港万丽海景酒店",
+    "englishName": "RENAISSANCE HONG KONG HARBOUR VIEW HOTEL",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "行政大床",
+    "breakfast": "双早",
+    "price": "4786",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "酒廊资格、开放安排及观景视角请确认"
+  },
+  {
+    "id": "hk-tsim-sha-tsui-hyatt-executive-king-dec31-2026",
+    "hotel": "香港尖沙咀凯悦酒店",
+    "englishName": "HYATT REGENCY HONG KONG TSIM SHA TSUI",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "行政大床",
+    "breakfast": "双早",
+    "price": "4066",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kimpton-harbour-dec31-2026-fresh",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "维港景观房",
+    "breakfast": "早餐请询",
+    "price": "35999",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "新报价 · 具体房型、床型及景观请询"
+  },
+  {
+    "id": "hk-kerry-harbour-king-jan01-03-2027",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "expiresOn": "2027-01-01",
+    "room": "海景大床",
+    "breakfast": "早餐请询",
+    "price": "3219",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体房期、早餐及是否可拆请询",
+    "checkIn": "2027-01-01",
+    "checkOut": "2027-01-03",
+    "dateLabel": "1月1日至3日 · 具体入住、退房及是否可拆请询"
+  },
+  {
+    "id": "sz-jinmao-jw-marriott-king-jan01-2027",
+    "hotel": "深圳金茂JW万豪酒店",
+    "englishName": "JW MARRIOTT HOTEL SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "大床房",
+    "breakfast": "双早",
+    "price": "1528",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-qianhai-jw-light-wing-wheel-balcony-dec31-2026",
+    "hotel": "深圳前海华侨城JW万豪酒店（光之翼）",
+    "englishName": "JW MARRIOTT SHENZHEN BAO'AN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "摩天轮阳台房",
+    "breakfast": "早餐请询",
+    "price": "2000",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体床型、房态请询"
+  },
+  {
+    "id": "sz-qianhai-jw-main-twin-dec31-2026",
+    "hotel": "深圳前海华侨城JW万豪酒店（主楼）",
+    "englishName": "JW MARRIOTT SHENZHEN BAO'AN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "主楼双床",
+    "breakfast": "早餐请询",
+    "price": "1515",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-pengnian-renaissance-suite-dec31-2026",
+    "hotel": "深圳彭年万丽酒店",
+    "englishName": "RENAISSANCE SHENZHEN LUOHU HOTEL",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "套房",
+    "breakfast": "早餐请询",
+    "price": "1400",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-park-hyatt-intercity-king-dec31-2026",
+    "hotel": "深圳柏悦酒店",
+    "englishName": "PARK HYATT SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2026-12-31"
+    ],
+    "expiresOn": "2026-12-31",
+    "room": "城际美景大床",
+    "breakfast": "双早",
+    "price": "3216",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-luohu-st-regis-city-king-jan01-2027",
+    "hotel": "深圳罗湖瑞吉酒店",
+    "englishName": "THE ST. REGIS SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "城景大床",
+    "breakfast": "双早",
+    "price": "2078",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-luohu-st-regis-city-twin-jan01-2027",
+    "hotel": "深圳罗湖瑞吉酒店",
+    "englishName": "THE ST. REGIS SHENZHEN",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-01"
+    ],
+    "expiresOn": "2027-01-01",
+    "room": "城景双床",
+    "breakfast": "双早",
+    "price": "2199",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
     "id": "hk-grand-hyatt-deluxe-sea-dec31-2026",
     "hotel": "香港君悦酒店",
     "englishName": "GRAND HYATT HONG KONG",
@@ -82,26 +322,6 @@ export const hotelOffers: HotelOffer[] = [
     "highlight": "实际床型、房态请询"
   },
   {
-    "id": "hk-conrad-deluxe-king-breakfast-cutoff-dec31-2026",
-    "hotel": "香港港丽康莱德酒店",
-    "englishName": "CONRAD HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-31"
-    ],
-    "expiresOn": "2026-12-31",
-    "breakfast": "双早",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "room": "豪华大床房",
-    "price": "6600",
-    "expiresAt": "2026-12-31T00:00:00+08:00",
-    "highlight": "供应方限今晚24:00前出售 · 酒廊资格及观景视角请确认"
-  },
-  {
     "id": "hk-courtyard-harbour-king-dec31-2026",
     "hotel": "香港万怡酒店（西营盘）",
     "englishName": "COURTYARD BY MARRIOTT HONG KONG",
@@ -119,24 +339,6 @@ export const hotelOffers: HotelOffer[] = [
     "priceUnit": "人民币 / 晚",
     "status": "available",
     "highlight": "具体门店及房内景观请询"
-  },
-  {
-    "id": "sz-xiangmihu-ic-no-breakfast-dec30-2026",
-    "hotel": "深圳国际交流中心洲际酒店（香蜜湖）",
-    "englishName": "INTERCONTINENTAL SHENZHEN ICSZ",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "房型请询",
-    "breakfast": "无早",
-    "price": "1099",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
   },
   {
     "id": "sz-bay-renaissance-bay-dec31-2026",
@@ -231,25 +433,6 @@ export const hotelOffers: HotelOffer[] = [
     "highlight": "代客转让 · 床型及房态请询"
   },
   {
-    "id": "sz-kapok-unspecified-king-dec30-2026",
-    "hotel": "深圳木棉花酒店（门店请询）",
-    "englishName": "KAPOK SHENZHEN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "大床房",
-    "breakfast": "双早",
-    "price": "600",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "供货描述为凯悦臻选 · 具体门店、品牌及房态请询"
-  },
-  {
     "id": "sz-qianhai-le-meridien-king-dec31-2026",
     "hotel": "深圳前海华侨城艾美酒店",
     "englishName": "LE MERIDIEN SHENZHEN BAO'AN",
@@ -323,24 +506,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "hk-hari-king-dec30-2026",
-    "hotel": "洲至奢选香港夏利酒店",
-    "englishName": "THE HARI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "大床房",
-    "breakfast": "无早",
-    "price": "1711",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
     "id": "hk-le-meridien-cyberport-nye-dec31-2026",
     "hotel": "香港数码港艾美酒店",
     "englishName": "LE MERIDIEN HONG KONG, CYBERPORT",
@@ -395,24 +560,6 @@ export const hotelOffers: HotelOffer[] = [
     "price": "4320",
     "priceUnit": "人民币 / 晚",
     "status": "available"
-  },
-  {
-    "id": "hk-conrad-advance-night-dec30-2026",
-    "hotel": "香港港丽康莱德酒店",
-    "englishName": "CONRAD HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "expiresOn": "2026-12-30",
-    "room": "12/30提前住附加价 · 仅搭配12/31跨年房 · 房型请询",
-    "breakfast": "早餐请询",
-    "price": "2990",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "checkIn": "2026-12-30",
-    "checkOut": "2026-12-31",
-    "dateLabel": "12月30日提前入住（仅限搭配12月31日跨年房）"
   },
   {
     "id": "hk-conrad-extend-jan01-2027",
@@ -542,205 +689,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "fs-dongping-poly-intercontinental-dec30-2026",
-    "hotel": "佛山东平保利洲际酒店",
-    "englishName": "INTERCONTINENTAL FOSHAN DONGPING",
-    "city": "佛山",
-    "cityEnglish": "FOSHAN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "世纪莲景观房",
-    "breakfast": "早餐请询",
-    "price": "750",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "fs-marriott-terrace-king-dec30-2026",
-    "hotel": "佛山万豪酒店",
-    "englishName": "FOSHAN MARRIOTT HOTEL",
-    "city": "佛山",
-    "cityEnglish": "FOSHAN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "露台大床房",
-    "breakfast": "双早",
-    "price": "888",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "fs-nanhai-litai-crowne-plaza-dec30-2026",
-    "hotel": "佛山南海利泰皇冠假日酒店",
-    "englishName": "CROWNE PLAZA FOSHAN NANHAI",
-    "city": "佛山",
-    "cityEnglish": "FOSHAN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "湖景房",
-    "breakfast": "早餐请询",
-    "price": "500",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "gz-window-crowne-plaza-river-king-dec30-2026",
-    "hotel": "广州之窗皇冠假日酒店",
-    "englishName": "CROWNE PLAZA GUANGZHOU WINDOW OF CANTON",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "江景大床房",
-    "breakfast": "早餐请询",
-    "price": "750",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "gz-baietan-four-points-city-king-dec30-2026",
-    "hotel": "广州白鹅潭福朋喜来登酒店",
-    "englishName": "FOUR POINTS BY SHERATON GUANGZHOU BAIETAN",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "尊享城景大床房",
-    "breakfast": "早餐请询",
-    "price": "630",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "gz-poly-intercontinental-tower-king-dec30-2026",
-    "hotel": "广州保利洲际酒店",
-    "englishName": "INTERCONTINENTAL GUANGZHOU EXHIBITION CENTER",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "塔景大床房",
-    "breakfast": "早餐请询",
-    "price": "1088",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "gz-canton-fair-courtyard-selected-king-dec30-2026",
-    "hotel": "广交会万怡酒店",
-    "englishName": "COURTYARD BY MARRIOTT GUANGZHOU CANTON FAIR",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "精选大床房",
-    "breakfast": "双早",
-    "price": "768",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-marriott-nanshan-king-dec30-2026",
-    "hotel": "深圳中洲万豪酒店",
-    "englishName": "SHENZHEN MARRIOTT HOTEL NANSHAN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "大床房",
-    "breakfast": "早餐请询",
-    "price": "1100",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-luohu-st-regis-king-dec30-2026",
-    "hotel": "深圳罗湖瑞吉酒店",
-    "englishName": "THE ST. REGIS SHENZHEN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "大床房",
-    "breakfast": "双早",
-    "price": "1488",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-pengnian-renaissance-suite-dec30-2026",
-    "hotel": "深圳彭年万丽酒店",
-    "englishName": "RENAISSANCE SHENZHEN LUOHU HOTEL",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "套房",
-    "breakfast": "早餐请询",
-    "price": "780",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "gz-shangri-la-random-king-dec30-jan01-2027",
-    "hotel": "广州香格里拉酒店",
-    "englishName": "SHANGRI-LA GUANGZHOU",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "expiresOn": "2026-12-30",
-    "room": "大床房 · 随机房型",
-    "breakfast": "双早",
-    "price": "1688",
-    "priceUnit": "人民币 / 两晚总价",
-    "status": "available",
-    "checkIn": "2026-12-30",
-    "checkOut": "2027-01-01",
-    "dateLabel": "12月30日入住，1月1日退房 · 两晚连住",
-    "highlight": "两晚打包预订，具体房型请询"
-  },
-  {
     "id": "sz-qianhai-st-regis-grand-deluxe-city-king-dec31-2026",
     "hotel": "深圳前海华侨城瑞吉酒店",
     "englishName": "THE ST. REGIS SHENZHEN QIANHAI",
@@ -773,189 +721,6 @@ export const hotelOffers: HotelOffer[] = [
     "room": "卡洛琳套房",
     "breakfast": "双早",
     "price": "6150",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-rosewood-harbour-dec30-jan02-2027",
-    "hotel": "香港瑰丽酒店",
-    "englishName": "ROSEWOOD HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "checkIn": "2026-12-30",
-    "checkOut": "2027-01-02",
-    "expiresOn": "2026-12-30",
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "34800",
-    "priceUnit": "人民币 / 三晚总价",
-    "status": "available",
-    "highlight": "实名预订，可查订单 · 三晚连住"
-  },
-  {
-    "id": "sz-yantian-hyatt-dec30-2026",
-    "hotel": "深圳盐田凯悦酒店",
-    "englishName": "HYATT REGENCY SHENZHEN YANTIAN",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "房型请询",
-    "breakfast": "双早",
-    "price": "500",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-luohu-kapok-dec30-2026",
-    "hotel": "深圳罗湖木棉花酒店",
-    "englishName": "KAPOK SHENZHEN LUOHU",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "房型请询",
-    "breakfast": "早餐请询",
-    "price": "500",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-luohu-port-hilton-garden-king-dec30-2026",
-    "hotel": "深圳罗湖口岸希尔顿花园酒店",
-    "englishName": "HILTON GARDEN INN SHENZHEN LUOHU PORT",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "大床房",
-    "breakfast": "双早",
-    "price": "500",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-xiangmihu-ic-deluxe-dec30-2026",
-    "hotel": "深圳国际交流中心洲际酒店（香蜜湖）",
-    "englishName": "INTERCONTINENTAL SHENZHEN ICSZ",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "豪华城景大床房",
-    "breakfast": "双早",
-    "price": "2199",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "referencePrice": "2900+",
-    "highlight": "具体房型及平台参考价请以确认结果为准"
-  },
-  {
-    "id": "gz-indigo-balcony-suite-dec30-2026",
-    "hotel": "广州海心沙英迪格酒店",
-    "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "breakfast": "双早",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "room": "阳台套房",
-    "price": "1299"
-  },
-  {
-    "id": "gz-indigo-tower-view-suite-dec30-2026",
-    "hotel": "广州海心沙英迪格酒店",
-    "englishName": "HOTEL INDIGO GUANGZHOU HAIXINSHA",
-    "city": "广州",
-    "cityEnglish": "GUANGZHOU",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "breakfast": "双早",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "room": "塔景套房",
-    "price": "1399"
-  },
-  {
-    "id": "sz-qianhai-jw-marriott-bay-dec30-2026",
-    "hotel": "深圳前海JW万豪酒店",
-    "englishName": "JW MARRIOTT SHENZHEN QIANHAI",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "checkIn": "2026-12-30",
-    "checkOut": "2026-12-31",
-    "dateLabel": "12月30日入住，12月31日退房",
-    "expiresOn": "2026-12-30",
-    "room": "湾景大床房",
-    "breakfast": "早餐请询",
-    "price": "1000",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "具体门店、早餐及房态请询"
-  },
-  {
-    "id": "sz-bay-renaissance-city-dec30-2026",
-    "hotel": "深圳湾万丽酒店",
-    "englishName": "RENAISSANCE SHENZHEN BAY HOTEL",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "城景房",
-    "breakfast": "无早",
-    "price": "950",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "sz-jen-qianhai-dec30-2026",
-    "hotel": "深圳前海JEN酒店",
-    "englishName": "JEN SHENZHEN QIANHAI",
-    "city": "深圳",
-    "cityEnglish": "SHENZHEN",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "房型请询",
-    "breakfast": "双早",
-    "price": "800",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
@@ -1091,25 +856,6 @@ export const hotelOffers: HotelOffer[] = [
     "status": "available"
   },
   {
-    "id": "hk-kimpton-essential-dec30-2026",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "酷享房",
-    "breakfast": "双早",
-    "price": "3360",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "highlight": "床型及景观请询"
-  },
-  {
     "id": "hk-conrad-king-dec31-2026",
     "hotel": "香港港丽康莱德酒店",
     "englishName": "CONRAD HONG KONG",
@@ -1126,64 +872,6 @@ export const hotelOffers: HotelOffer[] = [
     "priceUnit": "人民币 / 晚",
     "status": "available",
     "highlight": "早餐及房态请询"
-  },
-  {
-    "id": "hk-grand-hyatt-harbour-twin-dec30-jan01-2027",
-    "hotel": "香港君悦酒店",
-    "englishName": "GRAND HYATT HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "expiresOn": "2026-12-30",
-    "room": "海景双床房",
-    "breakfast": "双早",
-    "price": "25800",
-    "priceUnit": "人民币 / 两晚总价",
-    "status": "limited",
-    "stock": 1,
-    "highlight": "供应方称最后一间跨年房 · 两晚连住 · 房内烟花视角请询",
-    "checkIn": "2026-12-30",
-    "checkOut": "2027-01-01",
-    "dateLabel": "12月30日入住 · 1月1日退房"
-  },
-  {
-    "id": "hk-renaissance-sea-dec30-2026",
-    "hotel": "香港万丽海景酒店",
-    "englishName": "RENAISSANCE HONG KONG HARBOUR VIEW HOTEL",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "海景房",
-    "breakfast": "双早",
-    "price": "2760",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-marco-polo-prince-superior-dec30-2026",
-    "hotel": "香港马哥孛罗太子酒店",
-    "englishName": "PRINCE HOTEL, MARCO POLO",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "高级房",
-    "breakfast": "无早",
-    "price": "1610",
-    "priceUnit": "人民币 / 晚",
-    "status": "limited",
-    "stock": 3,
-    "highlight": "3间 · 房卡方式入住，具体流程请确认"
   },
   {
     "id": "hk-park-lane-king-dec31-2026",
@@ -1477,24 +1165,6 @@ export const hotelOffers: HotelOffer[] = [
     "priceUnit": "人民币 / 晚"
   },
   {
-    "id": "hk-holiday-inn-golden-mile-dec30-2026",
-    "hotel": "香港金域假日酒店",
-    "englishName": "HOLIDAY INN GOLDEN MILE HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "status": "available",
-    "priceUnit": "人民币 / 晚",
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "房型请询",
-    "price": "2160",
-    "highlight": "早餐及房态请询"
-  },
-  {
     "id": "hk-centric-king-twin-dec31-2026",
     "hotel": "香港维港凯悦尚萃酒店",
     "englishName": "HYATT CENTRIC VICTORIA HARBOUR HONG KONG",
@@ -1549,24 +1219,6 @@ export const hotelOffers: HotelOffer[] = [
     "breakfast": "双早",
     "price": "2408",
     "highlight": "具体门店及房态请询"
-  },
-  {
-    "id": "bangkok-w-suite-dec30-jan4-2027",
-    "hotel": "曼谷W酒店",
-    "englishName": "W BANGKOK",
-    "city": "曼谷",
-    "cityEnglish": "BANGKOK",
-    "region": "海外",
-    "homepage": true,
-    "checkIn": "2026-12-30",
-    "checkOut": "2027-01-04",
-    "expiresOn": "2026-12-30",
-    "room": "套房",
-    "price": "2208",
-    "priceUnit": "人民币 / 晚",
-    "status": "available",
-    "dateLabel": "12月30日入住 · 1月4日退房（5晚）",
-    "highlight": "早餐及是否可拆请询"
   },
   {
     "id": "sz-marriott-nanshan-open-suite-dec31-2026",
@@ -1761,26 +1413,9 @@ export const hotelOffers: HotelOffer[] = [
       "2026-12-31"
     ],
     "expiresOn": "2026-12-31",
-    "room": "大床房",
+    "room": "豪华大床房",
     "breakfast": "双早",
     "price": "2638",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "hk-kimpton-premium-harbour-dec30-2026",
-    "hotel": "香港尖沙咀金普顿酒店",
-    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
-    "city": "香港",
-    "cityEnglish": "HONG KONG",
-    "region": "粤港澳",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "尊享维港房（早餐请询）",
-    "price": "5159",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
@@ -1793,31 +1428,12 @@ export const hotelOffers: HotelOffer[] = [
     "region": "粤港澳",
     "homepage": true,
     "availableDates": [
-      "2026-12-30",
       "2026-12-31"
     ],
     "expiresOn": "2026-12-31",
     "room": "臻选客房",
     "breakfast": "双早",
     "price": "550",
-    "priceUnit": "人民币 / 晚",
-    "status": "available"
-  },
-  {
-    "id": "cq-lisirui-dec28-30-2026",
-    "hotel": "重庆丽思瑞酒店",
-    "englishName": "重庆丽思瑞酒店",
-    "city": "重庆",
-    "cityEnglish": "CHONGQING",
-    "region": "国内其他",
-    "homepage": true,
-    "availableDates": [
-      "2026-12-30"
-    ],
-    "expiresOn": "2026-12-30",
-    "room": "江景大床",
-    "breakfast": "双早",
-    "price": "700",
     "priceUnit": "人民币 / 晚",
     "status": "available"
   },
@@ -2120,22 +1736,6 @@ export const hotelOffers: HotelOffer[] = [
     "room": "房型请询",
     "price": "1308",
     "priceUnit": "人民币封顶 · 具体档期及房型请询",
-    "status": "available"
-  },
-  {
-    "id": "sanya-yalong-pullman-villa-dec30-2026",
-    "hotel": "三亚亚龙湾铂尔曼别墅度假酒店",
-    "englishName": "PULLMAN SANYA YALONG BAY VILLAS & RESORT",
-    "city": "三亚",
-    "cityEnglish": "SANYA",
-    "region": "国内其他",
-    "homepage": true,
-    "dateLabel": "有效期至12月30日 · 须提前预约，房态请询",
-    "expiresOn": "2026-12-30",
-    "room": "南洋泳池别墅 · 客名入住",
-    "breakfast": "双早",
-    "price": "950",
-    "priceUnit": "人民币 / 晚",
     "status": "available"
   },
   {
