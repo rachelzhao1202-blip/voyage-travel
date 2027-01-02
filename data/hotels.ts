@@ -63,6 +63,302 @@ export function formatAvailableHotelDates(dates: string[], today: string): strin
 // 有截止日的项目会在日期过后自动从首页隐藏。
 export const hotelOffers: HotelOffer[] = [
   {
+    "id": "sz-maxx-mixc-executive-seaview-king-jan02-2027",
+    "hotel": "深圳湾万象城美仑美奂酒店",
+    "englishName": "MAXX HOTEL SHENZHEN BAY MIXC",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "行政海景大床房 · 下午茶＋迷你吧",
+    "breakfast": "双早",
+    "price": "1488",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "下午茶、迷你吧的份数及具体礼遇以确认单为准"
+  },
+  {
+    "id": "sz-qianhai-jw-marriott-suite-jan02-2027",
+    "hotel": "深圳前海JW万豪酒店",
+    "englishName": "JW MARRIOTT SHENZHEN QIANHAI",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "套房",
+    "breakfast": "早餐请询",
+    "price": "1648",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体门店、套房房型及权益请询"
+  },
+  {
+    "id": "gz-w-wonderful-king-jan02-2027",
+    "hotel": "广州W酒店",
+    "englishName": "W GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "壮美大床房",
+    "breakfast": "双早",
+    "price": "1528",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "gz-ritz-premium-city-king-jan02-2027",
+    "hotel": "广州丽思卡尔顿酒店",
+    "englishName": "THE RITZ-CARLTON GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "尊贵城景大床房",
+    "breakfast": "双早",
+    "price": "1748",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "gz-ritz-canton-tower-river-jan02-2027",
+    "hotel": "广州丽思卡尔顿酒店",
+    "englishName": "THE RITZ-CARLTON GUANGZHOU",
+    "city": "广州",
+    "cityEnglish": "GUANGZHOU",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "广州塔江景房",
+    "breakfast": "双早",
+    "price": "2078",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体床型和景观请询"
+  },
+  {
+    "id": "hk-regent-harbour-jan02-2027",
+    "hotel": "香港丽晶酒店",
+    "englishName": "REGENT HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "维港海景房",
+    "breakfast": "双早",
+    "price": "8248",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体床型、景观及房态请询"
+  },
+  {
+    "id": "hk-kimpton-seaview-jan02-2027",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "3298",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kimpton-central-harbour-jan02-2027",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "中央维港海景房",
+    "breakfast": "双早",
+    "price": "4068",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "具体床型及景观请询"
+  },
+  {
+    "id": "hk-kimpton-seaview-breakfast-pending-jan02-2027",
+    "hotel": "香港尖沙咀金普顿酒店",
+    "englishName": "KIMPTON TSIM SHA TSUI HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "海景房",
+    "breakfast": "早餐请询",
+    "price": "2528",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "早餐及床型待确认"
+  },
+  {
+    "id": "hk-conrad-seaview-twin-jan02-2027",
+    "hotel": "香港港丽康莱德酒店",
+    "englishName": "CONRAD HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "海景双床房",
+    "breakfast": "双早",
+    "price": "3298",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kowloon-shangri-deluxe-jan02-2027",
+    "hotel": "九龙香格里拉酒店",
+    "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "豪华房",
+    "breakfast": "双早",
+    "price": "2308",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kowloon-shangri-seaview-king-jan02-2027",
+    "hotel": "九龙香格里拉酒店",
+    "englishName": "KOWLOON SHANGRI-LA, HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "海景大床房",
+    "breakfast": "双早",
+    "price": "3188",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-renaissance-seaview-jan02-2027",
+    "hotel": "香港万丽海景酒店",
+    "englishName": "RENAISSANCE HONG KONG HARBOUR VIEW HOTEL",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "海景房",
+    "breakfast": "双早",
+    "price": "2748",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "hk-kerry-seaview-jan02-2027",
+    "hotel": "香港嘉里酒店",
+    "englishName": "KERRY HOTEL HONG KONG",
+    "city": "香港",
+    "cityEnglish": "HONG KONG",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-02"
+    ],
+    "expiresOn": "2027-01-02",
+    "room": "海景房",
+    "breakfast": "早餐请询",
+    "price": "2748",
+    "priceUnit": "人民币 / 晚",
+    "status": "available"
+  },
+  {
+    "id": "sz-andaz-premium-seaview-suite-jan07-08-2027",
+    "hotel": "深圳湾安达仕酒店",
+    "englishName": "ANDAZ SHENZHEN BAY",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "availableDates": [
+      "2027-01-07",
+      "2027-01-08"
+    ],
+    "expiresOn": "2027-01-08",
+    "room": "尊贵海景套房",
+    "breakfast": "双早",
+    "price": "3948",
+    "priceUnit": "人民币 / 晚",
+    "status": "available",
+    "highlight": "1月7日或8日入住，单晚价格"
+  },
+  {
+    "id": "sz-andaz-premium-seaview-suite-jan07-09-package-2027",
+    "hotel": "深圳湾安达仕酒店",
+    "englishName": "ANDAZ SHENZHEN BAY",
+    "city": "深圳",
+    "cityEnglish": "SHENZHEN",
+    "region": "粤港澳",
+    "homepage": true,
+    "expiresOn": "2027-01-07",
+    "room": "尊贵海景套房 · 两晚连住",
+    "breakfast": "双早",
+    "price": "7578",
+    "priceUnit": "人民币 / 两晚总价",
+    "status": "available",
+    "checkIn": "2027-01-07",
+    "checkOut": "2027-01-09",
+    "dateLabel": "1月7日入住 · 1月9日退房 · 两晚连住（房期请询）"
+  },
+  {
     "id": "hk-regent-harbour-king-jan01-03-2027",
     "hotel": "香港丽晶酒店",
     "englishName": "REGENT HONG KONG",
